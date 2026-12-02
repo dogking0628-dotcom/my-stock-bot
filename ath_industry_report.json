@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-01",
+  "timestamp": "2026-12-02",
   "tangle_breakout": [],
   "trade_date": "2026-12-02",
   "data_date": "2026-12-01",
   "ref_trading_date": "2026-12-01",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1077,
+  "total_analyzed": 1075,
   "exact_ath": [
     {
       "today": 71.5999984741211,
@@ -38,7 +38,7 @@
         "跳空缺口",
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -73,7 +73,7 @@
         "漲停鎖死",
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -175,7 +175,7 @@
         "跳空缺口",
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -375,8 +375,8 @@
         "跳空缺口",
         "ATH",
         "族群同步",
-        "QQQ+1.8%",
-        "IGV+1.1%"
+        "QQQ+1.1%",
+        "IGV+1.3%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -411,17 +411,17 @@
         "跳空缺口",
         "ATH",
         "族群同步",
-        "QQQ+1.8%",
-        "IGV+1.1%"
+        "QQQ+1.1%",
+        "IGV+1.3%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
     },
     {
       "today": 135.0,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.025076330146654,
-      "from_high_pct": 2.507633014665389,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.0250764489144677,
+      "from_high_pct": 2.5076448914467697,
       "bullish": true,
       "bullish_fast": false,
       "change_pct": 9.756097560975618,
@@ -481,7 +481,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -548,7 +548,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -648,7 +648,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%",
+        "QQQ+1.1%",
         "投信+299張"
       ],
       "tier": "⭐⭐",
@@ -716,7 +716,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -750,7 +750,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -800,7 +800,7 @@
       "ma5": 137.5,
       "ma20": 134.03719635009764,
       "ma60": 128.28510106404622,
-      "ma200": 122.62200759887695,
+      "ma200": 122.62200786590576,
       "gap_up": false,
       "close_near_high": false,
       "long_red": false,
@@ -851,7 +851,7 @@
         "跳空缺口",
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -886,7 +886,7 @@
         "漲停鎖死",
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -988,7 +988,7 @@
         "跳空缺口",
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -1188,8 +1188,8 @@
         "跳空缺口",
         "ATH",
         "族群同步",
-        "QQQ+1.8%",
-        "IGV+1.1%"
+        "QQQ+1.1%",
+        "IGV+1.3%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -1224,17 +1224,17 @@
         "跳空缺口",
         "ATH",
         "族群同步",
-        "QQQ+1.8%",
-        "IGV+1.1%"
+        "QQQ+1.1%",
+        "IGV+1.3%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
     },
     {
       "today": 135.0,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.025076330146654,
-      "from_high_pct": 2.507633014665389,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.0250764489144677,
+      "from_high_pct": 2.5076448914467697,
       "bullish": true,
       "bullish_fast": false,
       "change_pct": 9.756097560975618,
@@ -1294,7 +1294,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1361,7 +1361,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1461,7 +1461,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%",
+        "QQQ+1.1%",
         "投信+299張"
       ],
       "tier": "⭐⭐",
@@ -1529,7 +1529,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1563,7 +1563,7 @@
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+1.8%"
+        "QQQ+1.1%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1613,7 +1613,7 @@
       "ma5": 137.5,
       "ma20": 134.03719635009764,
       "ma60": 128.28510106404622,
-      "ma200": 122.62200759887695,
+      "ma200": 122.62200786590576,
       "gap_up": false,
       "close_near_high": false,
       "long_red": false,
@@ -1898,6 +1898,6 @@
       "why": "6日+34%>32%"
     }
   ],
-  "intraday_updated": "2026-12-01 23:05",
+  "intraday_updated": "2026-12-02 01:09",
   "is_intraday": true
 }

@@ -14749,12 +14749,12 @@
   "cW9rQGJva48": {
     "status": "error",
     "error": "ERROR: [youtube] cW9rQGJva48: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-    "fetched_at": "2026-11-30T23:54"
+    "fetched_at": "2026-12-02T08:27"
   },
   "RYay9SZ5yiQ": {
     "status": "error",
-    "error": "ERROR: [youtube] RYay9SZ5yiQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
-    "fetched_at": "2026-11-20T19:01"
+    "error": "ERROR: [youtube] RYay9SZ5yiQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+    "fetched_at": "2026-12-02T08:27"
   },
   "vDGkwNm0VJI": {
     "status": "error",
@@ -14908,7 +14908,7 @@
   "1DgrwdA1Qh0": {
     "status": "error",
     "error": "ERROR: [youtube] 1DgrwdA1Qh0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-    "fetched_at": "2026-11-30T23:54"
+    "fetched_at": "2026-12-02T08:27"
   },
   "08aoHwj4rk0": {
     "status": "error",
@@ -14938,16 +14938,41 @@
   "OXVR_I_wEu4": {
     "status": "error",
     "error": "ERROR: [youtube] OXVR_I_wEu4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-    "fetched_at": "2026-11-30T23:53"
+    "fetched_at": "2026-12-02T08:27"
   },
   "gAzzY2Rk-ZI": {
     "status": "error",
     "error": "ERROR: [youtube] gAzzY2Rk-ZI: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-    "fetched_at": "2026-11-30T23:54"
+    "fetched_at": "2026-12-02T08:27"
   },
   "PY6vytvL-4s": {
     "status": "error",
     "error": "ERROR: [youtube] PY6vytvL-4s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-    "fetched_at": "2026-11-30T23:54"
+    "fetched_at": "2026-12-02T08:27"
+  },
+  "RMq2LOgBLww": {
+    "status": "error",
+    "error": "ERROR: [youtube] RMq2LOgBLww: This video is available to this channel's members on level: 先探鐵粉 (or any higher level). Join this channel to get access to members-only content and other exclusive perks.",
+    "fetched_at": "2026-12-02T08:26"
+  },
+  "5JdVQCoWDZo": {
+    "status": "error",
+    "error": "ERROR: [youtube] 5JdVQCoWDZo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+    "fetched_at": "2026-12-02T08:26"
+  },
+  "VNBMwz1d70I": {
+    "status": "error",
+    "error": "ERROR: [youtube] VNBMwz1d70I: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+    "fetched_at": "2026-12-02T08:26"
+  },
+  "JOFPiildKrs": {
+    "status": "error",
+    "error": "ERROR: [youtube] JOFPiildKrs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+    "fetched_at": "2026-12-02T08:27"
+  },
+  "gH8amo-YbHk": {
+    "status": "error",
+    "error": "ERROR: [youtube] gH8amo-YbHk: This video is available to this channel's members on level: 鈔級感謝 (or any higher level). Join this channel to get access to members-only content and other exclusive perks.",
+    "fetched_at": "2026-12-02T08:27"
   }
 }

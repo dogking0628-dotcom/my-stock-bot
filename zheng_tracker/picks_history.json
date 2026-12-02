@@ -25834,6 +25834,118 @@
       "current_price": 144.0,
       "current_return": 0.0,
       "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-02",
+      "ticker": "1519.TW",
+      "name": "華城",
+      "sector": "重電_電網",
+      "pick_price": 525.0,
+      "stage": "BULL_PULLBACK",
+      "reason": "重電_電網 強勢(-2.0) + 個股 5d+21.2% + 有 CB",
+      "cb_codes": [
+        "151907"
+      ],
+      "max_price": 525.0,
+      "current_price": 525.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-02",
+      "ticker": "3019.TW",
+      "name": "亞光",
+      "sector": "光學_鏡頭",
+      "pick_price": 122.0,
+      "stage": "BULL_PULLBACK",
+      "reason": "光學_鏡頭 強勢(-3.0) + 個股 5d+13.0% + 有 CB",
+      "cb_codes": [
+        "301907"
+      ],
+      "max_price": 122.0,
+      "current_price": 122.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-02",
+      "ticker": "3008.TW",
+      "name": "大立光",
+      "sector": "光學_鏡頭",
+      "pick_price": 4405.0,
+      "stage": "BULL_PULLBACK",
+      "reason": "光學_鏡頭 強勢(-3.0) + 個股 5d+9.4% + 有 CB",
+      "cb_codes": [
+        "300806"
+      ],
+      "max_price": 4405.0,
+      "current_price": 4405.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-02",
+      "ticker": "1503.TW",
+      "name": "士電",
+      "sector": "重電_電網",
+      "pick_price": 165.5,
+      "stage": "BULL_PULLBACK",
+      "reason": "重電_電網 強勢(-2.0) + 個股 5d+8.2% + 有 CB",
+      "cb_codes": [
+        "150305"
+      ],
+      "max_price": 165.5,
+      "current_price": 165.5,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-02",
+      "ticker": "1513.TW",
+      "name": "中興電",
+      "sector": "重電_電網",
+      "pick_price": 138.5,
+      "stage": "BULL_PULLBACK",
+      "reason": "重電_電網 強勢(-2.0) + 個股 5d+4.1% + 有 CB",
+      "cb_codes": [
+        "151306"
+      ],
+      "max_price": 138.5,
+      "current_price": 138.5,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-02",
+      "ticker": "2385.TW",
+      "name": "群光",
+      "sector": "光學_鏡頭",
+      "pick_price": 93.1,
+      "stage": "BULL_PULLBACK",
+      "reason": "光學_鏡頭 強勢(-3.0) + 個股 5d+4.0% + 有 CB",
+      "cb_codes": [
+        "238505"
+      ],
+      "max_price": 93.1,
+      "current_price": 93.1,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-02",
+      "ticker": "4174.TWO",
+      "name": "浩鼎",
+      "sector": "生技",
+      "pick_price": 64.8,
+      "stage": "BULL_PULLBACK",
+      "reason": "生技 強勢(+40.6) + 個股 5d-2.1% + 有 CB",
+      "cb_codes": [
+        "417405"
+      ],
+      "max_price": 64.8,
+      "current_price": 64.8,
+      "current_return": 0.0,
+      "days_held": 0
     }
   ],
   "closed_picks": []

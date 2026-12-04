@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-03",
+  "timestamp": "2026-12-04",
   "tangle_breakout": [],
   "trade_date": "2026-12-04",
   "data_date": "2026-12-03",
   "ref_trading_date": "2026-12-03",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1076,
+  "total_analyzed": 1075,
   "exact_ath": [
     {
       "today": 82.19999694824219,
@@ -66,11 +66,10 @@
       "market_cap_billions": 205.90241792,
       "mcap_pass": true,
       "sitc_net_shares": -2000,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -104,8 +103,7 @@
       "momentum_notes": [
         "量爆價揚",
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -135,11 +133,10 @@
       "market_cap_billions": 33.98867968,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -208,8 +205,7 @@
         "漲停鎖死",
         "ATH",
         "族群同步",
-        "QQQ+0.9%",
-        "IGV+1.8%"
+        "IGV+0.6%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -373,11 +369,10 @@
       "market_cap_billions": 92.45348864,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -451,9 +446,9 @@
     },
     {
       "today": 138.0,
-      "monthly_max_2y": 131.69749450683594,
-      "ratio": 1.0478559255570115,
-      "from_high_pct": 4.785592555701146,
+      "monthly_max_2y": 131.697509765625,
+      "ratio": 1.0478558041499129,
+      "from_high_pct": 4.785580414991286,
       "bullish": true,
       "bullish_fast": false,
       "change_pct": 5.343511450381677,
@@ -542,11 +537,10 @@
       "market_cap_billions": 2564.95730688,
       "mcap_pass": true,
       "sitc_net_shares": -108000,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -576,11 +570,10 @@
       "market_cap_billions": 97.81042176,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -610,11 +603,10 @@
       "market_cap_billions": 56.42003456,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -649,8 +641,7 @@
         "漲停鎖死",
         "ATH",
         "族群同步",
-        "QQQ+0.9%",
-        "IGV+1.8%"
+        "IGV+0.6%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -779,12 +770,11 @@
       "market_cap_billions": 78.10587136,
       "mcap_pass": false,
       "sitc_net_shares": 70000,
-      "momentum_score": 75,
+      "momentum_score": 70,
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+0.9%",
-        "IGV+1.8%",
+        "IGV+0.6%",
         "投信+70張"
       ],
       "tier": "⭐⭐",
@@ -950,11 +940,10 @@
       "market_cap_billions": 205.90241792,
       "mcap_pass": true,
       "sitc_net_shares": -2000,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -988,8 +977,7 @@
       "momentum_notes": [
         "量爆價揚",
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -1019,11 +1007,10 @@
       "market_cap_billions": 33.98867968,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1092,8 +1079,7 @@
         "漲停鎖死",
         "ATH",
         "族群同步",
-        "QQQ+0.9%",
-        "IGV+1.8%"
+        "IGV+0.6%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -1257,11 +1243,10 @@
       "market_cap_billions": 92.45348864,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1335,9 +1320,9 @@
     },
     {
       "today": 138.0,
-      "monthly_max_2y": 131.69749450683594,
-      "ratio": 1.0478559255570115,
-      "from_high_pct": 4.785592555701146,
+      "monthly_max_2y": 131.697509765625,
+      "ratio": 1.0478558041499129,
+      "from_high_pct": 4.785580414991286,
       "bullish": true,
       "bullish_fast": false,
       "change_pct": 5.343511450381677,
@@ -1426,11 +1411,10 @@
       "market_cap_billions": 2564.95730688,
       "mcap_pass": true,
       "sitc_net_shares": -108000,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1460,11 +1444,10 @@
       "market_cap_billions": 97.81042176,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1494,11 +1477,10 @@
       "market_cap_billions": 56.42003456,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "族群同步",
-        "QQQ+0.9%"
+        "族群同步"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1533,8 +1515,7 @@
         "漲停鎖死",
         "ATH",
         "族群同步",
-        "QQQ+0.9%",
-        "IGV+1.8%"
+        "IGV+0.6%"
       ],
       "tier": "⭐⭐⭐",
       "next_day_prob": "≥85%"
@@ -1663,12 +1644,11 @@
       "market_cap_billions": 78.10587136,
       "mcap_pass": false,
       "sitc_net_shares": 70000,
-      "momentum_score": 75,
+      "momentum_score": 70,
       "momentum_notes": [
         "ATH",
         "族群同步",
-        "QQQ+0.9%",
-        "IGV+1.8%",
+        "IGV+0.6%",
         "投信+70張"
       ],
       "tier": "⭐⭐",
@@ -2003,5 +1983,7 @@
       "name": "大眾控",
       "why": "6日+39%>32%"
     }
-  ]
+  ],
+  "intraday_updated": "2026-12-04 01:18",
+  "is_intraday": true
 }

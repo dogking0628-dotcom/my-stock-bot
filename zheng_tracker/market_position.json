@@ -1,38 +1,39 @@
 {
-  "date": "2026-12-04 21:32",
-  "stage": "BULL_MID",
-  "label": "⚡ 多頭中段",
-  "desc": "靠近支撐但未明顯回檔",
+  "date": "2026-12-05 21:23",
+  "stage": "CONSOLIDATION",
+  "label": "💤 底部盤整",
+  "desc": "震盪等方向，鄭大「等突破或破底」階段",
   "notes": [
-    "距 MA200 +0.4%（接近支撐）"
+    "距 MA200 -2.3%（盤整區）",
+    "20 日振幅 3.2% 量縮 0.8x"
   ],
   "indicators": {
-    "price": 42043.09,
-    "ma60": 44817.15,
-    "ma120": 44905.12,
-    "ma200": 41883.24,
-    "ma87_zheng": 44812.83,
-    "ma284_zheng": 37953.56,
-    "bias_87_pct": -6.18,
-    "bias_284_pct": 10.78,
+    "price": 40963.46,
+    "ma60": 44724.02,
+    "ma120": 44886.26,
+    "ma200": 41927.08,
+    "ma87_zheng": 44823.46,
+    "ma284_zheng": 38006.3,
+    "bias_87_pct": -8.61,
+    "bias_284_pct": 7.78,
     "zheng_da_signal": "⚪ 鄭大兩線整理中",
-    "dist_ma60_pct": -6.19,
-    "dist_ma120_pct": -6.37,
-    "dist_ma200_pct": 0.38,
-    "ret_5d": 7.38,
-    "ret_20d": 1.13,
-    "ret_60d": -8.32,
-    "rsi_daily": 45.5,
-    "weekly_K": 33.0,
-    "monthly_K": 68.2,
-    "monthly_D": 78.6,
-    "vol_ratio_20": 0.84,
-    "vol_avg_20": 4544950.0
+    "dist_ma60_pct": -8.41,
+    "dist_ma120_pct": -8.74,
+    "dist_ma200_pct": -2.3,
+    "ret_5d": 4.21,
+    "ret_20d": 3.18,
+    "ret_60d": -12.0,
+    "rsi_daily": 49.8,
+    "weekly_K": 30.5,
+    "monthly_K": 66.3,
+    "monthly_D": 77.9,
+    "vol_ratio_20": 0.83,
+    "vol_avg_20": 4438035.0
   },
   "playbook": {
-    "sector_focus": "取 5 日 TOP 3 強勢族群",
-    "cb_filter": "族群中找有 CB 的個股",
-    "action": "⚡ 健康牛市：可分批進場強勢族群有 CB 的個股",
-    "risk_advice": "滿倉持有，逢回加碼"
+    "sector_focus": "取 20 日累積漲幅 TOP 3（誰先發動）",
+    "cb_filter": "優先有 CB 的（盤整時 CB 風險低）",
+    "action": "💤 盤整：耐心等突破方向",
+    "risk_advice": "保持中等倉位，不躁進"
   }
 }

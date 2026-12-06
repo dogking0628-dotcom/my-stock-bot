@@ -26140,6 +26140,102 @@
       "current_price": 3045.0,
       "current_return": 0.0,
       "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-05",
+      "ticker": "4174.TWO",
+      "name": "浩鼎",
+      "sector": "生技",
+      "pick_price": 78.3,
+      "stage": "CONSOLIDATION",
+      "reason": "生技 強勢(+61.3) + 個股 5d+19.5% + 有 CB",
+      "cb_codes": [
+        "417405"
+      ],
+      "max_price": 78.3,
+      "current_price": 78.3,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-05",
+      "ticker": "1519.TW",
+      "name": "華城",
+      "sector": "重電_電網",
+      "pick_price": 550.0,
+      "stage": "CONSOLIDATION",
+      "reason": "重電_電網 強勢(+8.6) + 個股 5d+13.6% + 有 CB",
+      "cb_codes": [
+        "151907"
+      ],
+      "max_price": 550.0,
+      "current_price": 550.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-05",
+      "ticker": "2308.TW",
+      "name": "台達電",
+      "sector": "AI_散熱電源",
+      "pick_price": 1200.0,
+      "stage": "CONSOLIDATION",
+      "reason": "AI_散熱電源 強勢(+18.7) + 個股 5d+6.7% + 有 CB",
+      "cb_codes": [
+        "230806"
+      ],
+      "max_price": 1200.0,
+      "current_price": 1200.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-05",
+      "ticker": "1503.TW",
+      "name": "士電",
+      "sector": "重電_電網",
+      "pick_price": 165.0,
+      "stage": "CONSOLIDATION",
+      "reason": "重電_電網 強勢(+8.6) + 個股 5d+2.8% + 有 CB",
+      "cb_codes": [
+        "150305"
+      ],
+      "max_price": 165.0,
+      "current_price": 165.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-05",
+      "ticker": "3017.TW",
+      "name": "奇鋐",
+      "sector": "AI_散熱電源",
+      "pick_price": 2855.0,
+      "stage": "CONSOLIDATION",
+      "reason": "AI_散熱電源 強勢(+18.7) + 個股 5d+1.8% + 有 CB",
+      "cb_codes": [
+        "301708"
+      ],
+      "max_price": 2855.0,
+      "current_price": 2855.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-05",
+      "ticker": "1513.TW",
+      "name": "中興電",
+      "sector": "重電_電網",
+      "pick_price": 139.0,
+      "stage": "CONSOLIDATION",
+      "reason": "重電_電網 強勢(+8.6) + 個股 5d+1.5% + 有 CB",
+      "cb_codes": [
+        "151306"
+      ],
+      "max_price": 139.0,
+      "current_price": 139.0,
+      "current_return": 0.0,
+      "days_held": 0
     }
   ],
   "closed_picks": []

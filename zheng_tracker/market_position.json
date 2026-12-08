@@ -1,39 +1,38 @@
 {
-  "date": "2026-12-06 21:25",
-  "stage": "CONSOLIDATION",
-  "label": "💤 底部盤整",
-  "desc": "震盪等方向，鄭大「等突破或破底」階段",
+  "date": "2026-12-08 03:05",
+  "stage": "BEAR_START",
+  "label": "❌ 空頭起跌",
+  "desc": "剛跌破 MA60，注意進一步下殺",
   "notes": [
-    "距 MA200 -2.3%（盤整區）",
-    "20 日振幅 3.2% 量縮 0.8x"
+    "跌破 MA60(-12.2%) + 5 日跌 -6.0%"
   ],
   "indicators": {
-    "price": 40963.46,
-    "ma60": 44724.02,
-    "ma120": 44886.26,
-    "ma200": 41927.08,
-    "ma87_zheng": 44823.46,
-    "ma284_zheng": 38006.3,
-    "bias_87_pct": -8.61,
-    "bias_284_pct": 7.78,
+    "price": 39036.4,
+    "ma60": 44448.86,
+    "ma120": 44807.97,
+    "ma200": 41996.24,
+    "ma87_zheng": 44764.49,
+    "ma284_zheng": 38093.57,
+    "bias_87_pct": -12.8,
+    "bias_284_pct": 2.48,
     "zheng_da_signal": "⚪ 鄭大兩線整理中",
-    "dist_ma60_pct": -8.41,
-    "dist_ma120_pct": -8.74,
-    "dist_ma200_pct": -2.3,
-    "ret_5d": 4.21,
-    "ret_20d": 3.18,
-    "ret_60d": -12.0,
-    "rsi_daily": 49.8,
-    "weekly_K": 30.5,
-    "monthly_K": 66.3,
-    "monthly_D": 77.9,
-    "vol_ratio_20": 0.83,
-    "vol_avg_20": 4438035.0
+    "dist_ma60_pct": -12.18,
+    "dist_ma120_pct": -12.88,
+    "dist_ma200_pct": -7.05,
+    "ret_5d": -6.03,
+    "ret_20d": -8.61,
+    "ret_60d": -17.13,
+    "rsi_daily": 46.8,
+    "weekly_K": 28.9,
+    "monthly_K": 62.7,
+    "monthly_D": 76.7,
+    "vol_ratio_20": null,
+    "vol_avg_20": 4158410.0
   },
   "playbook": {
-    "sector_focus": "取 20 日累積漲幅 TOP 3（誰先發動）",
-    "cb_filter": "優先有 CB 的（盤整時 CB 風險低）",
-    "action": "💤 盤整：耐心等突破方向",
-    "risk_advice": "保持中等倉位，不躁進"
+    "sector_focus": "觀察族群輪動（誰先跌透）",
+    "cb_filter": "暫緩進場，等位階轉穩",
+    "action": "❌ 空頭起跌：減碼至 50%，停利強勢族群",
+    "risk_advice": "不要逆勢攤平，等月 K 翻低"
   }
 }

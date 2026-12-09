@@ -172,9 +172,9 @@
     },
     {
       "today": 145.0,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.1010079101575172,
-      "from_high_pct": 10.100791015751721,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.1010080377229468,
+      "from_high_pct": 10.100803772294675,
       "bullish": true,
       "bullish_fast": false,
       "change_pct": -4.290429042904287,
@@ -858,9 +858,9 @@
     },
     {
       "today": 145.0,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.1010079101575172,
-      "from_high_pct": 10.100791015751721,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.1010080377229468,
+      "from_high_pct": 10.100803772294675,
       "bullish": true,
       "bullish_fast": false,
       "change_pct": -4.290429042904287,
@@ -1695,13 +1695,15 @@
   "top_industry": "其他",
   "market_regime": {
     "today": 90.44999694824219,
-    "ma200": 97.24738361358642,
-    "ma20": 94.69499931335449,
-    "ext_pct": -6.989788735451974,
+    "ma200": 97.33637004852295,
+    "ma20": 94.09999961853028,
+    "ext_pct": -7.074820128229408,
     "in_stage2": false,
     "below_ma20": true
   },
   "v4_blocked": true,
   "v44_paused": false,
-  "v45_filtered": []
+  "v45_filtered": [],
+  "intraday_updated": "2026-12-09 12:44",
+  "is_intraday": true
 }

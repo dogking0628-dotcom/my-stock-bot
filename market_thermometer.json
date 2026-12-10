@@ -1,33 +1,33 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "top50_breadth": {
   "count": 0,
   "total": 50,
   "codes": []
  },
  "turnover": {
-  "twse_date_roc": "115/12/09",
-  "twse_amount": 556153977222.0,
-  "combined_est": 656261693121.96,
+  "twse_date_roc": "115/12/10",
+  "twse_amount": 606374928547.0,
+  "combined_est": 715522415685.46,
   "sky_alert": false,
   "threshold": 1500000000000.0,
   "note": "合計=上市×1.18 估算(TPEX API 擋外部連線)"
  },
  "ma87": {
   "twii": {
-   "close": 38633.29,
-   "ma87": 44709.16701149425,
+   "close": 38880.12,
+   "ma87": 44657.66655172414,
    "above": false,
-   "gap_pct": -13.589779048963734,
-   "date": "2026-12-09",
+   "gap_pct": -12.937412538186187,
+   "date": "2026-12-10",
    "src": "finmind"
   },
   "twoii": {
-   "close": 302.13,
-   "ma87": 372.7335632183908,
+   "close": 310.27,
+   "ma87": 371.9891954022989,
    "above": false,
-   "gap_pct": -18.942099715614557,
-   "date": "2026-12-09",
+   "gap_pct": -16.59166345827621,
+   "date": "2026-12-10",
    "src": "finmind"
   },
   "strength": "🔴 雙空頭"

@@ -1,13 +1,7 @@
 {
-  "timestamp": "2026-12-11",
+  "timestamp": "2026-12-14",
   "strategy": "V2 原版 (實測 OOS PF 1.83 / 主回測 PF 1.69, 抗崩盤強·常空手)",
-  "top_industries": [
-    {
-      "industry": "資訊服務",
-      "count": 6,
-      "bullish_count": 5
-    }
-  ],
+  "top_industries": [],
   "picks": [],
   "params": {
     "top_industries": 2,

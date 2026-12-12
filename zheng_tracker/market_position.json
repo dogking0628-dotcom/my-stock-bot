@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11 06:42",
+  "date": "2026-12-12 06:39",
   "stage": "BEAR_PULLBACK",
   "label": "📉 跌破關鍵均線",
   "desc": "距 MA200 -12.5%",
@@ -26,8 +26,8 @@
     "weekly_K": 23.6,
     "monthly_K": 58.6,
     "monthly_D": 75.3,
-    "vol_ratio_20": null,
-    "vol_avg_20": 3880920.0
+    "vol_ratio_20": 0.76,
+    "vol_avg_20": 4033355.0
   },
   "playbook": {}
 }

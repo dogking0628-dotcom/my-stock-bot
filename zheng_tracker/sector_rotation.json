@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12 06:39",
+  "date": "2026-12-13 05:19",
   "market_position": "BEAR_PULLBACK",
   "sector_results": {
     "半導體_晶圓代工": {
@@ -168,8 +168,8 @@
       },
       "top_member": "2382.TW",
       "rs_rank_5d": 15,
-      "rs_rank_20d": 9,
-      "rs_momentum": -6
+      "rs_rank_20d": 8,
+      "rs_momentum": -7
     },
     "AI_散熱電源": {
       "avg_5d": -20.19,
@@ -219,9 +219,9 @@
         }
       },
       "top_member": "6658.TW",
-      "rs_rank_5d": 12,
+      "rs_rank_5d": 11,
       "rs_rank_20d": 12,
-      "rs_momentum": 0
+      "rs_momentum": 1
     },
     "光學_鏡頭": {
       "avg_5d": -6.39,
@@ -248,9 +248,9 @@
         }
       },
       "top_member": "2385.TW",
-      "rs_rank_5d": 11,
+      "rs_rank_5d": 10,
       "rs_rank_20d": 10,
-      "rs_momentum": -1
+      "rs_momentum": 0
     },
     "機構_散熱": {
       "avg_5d": -11.67,
@@ -301,8 +301,8 @@
       },
       "top_member": "2634.TW",
       "rs_rank_5d": 3,
-      "rs_rank_20d": 8,
-      "rs_momentum": 5
+      "rs_rank_20d": 7,
+      "rs_momentum": 4
     },
     "重電_電網": {
       "avg_5d": -7.06,
@@ -364,9 +364,9 @@
         }
       },
       "top_member": "2609.TW",
-      "rs_rank_5d": 9,
+      "rs_rank_5d": 8,
       "rs_rank_20d": 5,
-      "rs_momentum": -4
+      "rs_momentum": -3
     },
     "金融": {
       "avg_5d": -7.05,
@@ -490,45 +490,45 @@
       "rs_momentum": 9
     },
     "ETF_大盤": {
-      "avg_5d": -4.84,
-      "avg_20d": -9.43,
+      "avg_5d": -6.64,
+      "avg_20d": -13.44,
       "member_count": 7,
       "members": {
         "0050.TW": {
-          "price": 91.1,
-          "ret_5d": -8.17,
-          "ret_20d": -9.76,
-          "vol_avg": 251932059.0
+          "price": 86.15,
+          "ret_5d": -10.63,
+          "ret_20d": -15.95,
+          "vol_avg": 249729822.0
         },
         "0056.TW": {
-          "price": 46.84,
-          "ret_5d": -4.39,
-          "ret_20d": -10.53,
-          "vol_avg": 65990207.0
+          "price": 45.0,
+          "ret_5d": -6.68,
+          "ret_20d": -15.09,
+          "vol_avg": 65660655.0
         },
         "00646.TW": {
-          "price": 75.1,
-          "ret_5d": -2.53,
-          "ret_20d": -4.51,
-          "vol_avg": 2966843.0
+          "price": 73.25,
+          "ret_5d": -3.81,
+          "ret_20d": -6.81,
+          "vol_avg": 2952917.0
         },
         "00885.TW": {
-          "price": 17.08,
-          "ret_5d": 1.01,
-          "ret_20d": -5.74,
-          "vol_avg": 2660500.0
+          "price": 17.01,
+          "ret_5d": 0.95,
+          "ret_20d": -5.92,
+          "vol_avg": 2659598.0
         },
         "00940.TW": {
-          "price": 11.27,
-          "ret_5d": -2.4,
-          "ret_20d": -7.05,
-          "vol_avg": 13323287.0
+          "price": 10.84,
+          "ret_5d": -4.48,
+          "ret_20d": -11.54,
+          "vol_avg": 13318807.0
         },
         "00981A.TW": {
-          "price": 21.58,
-          "ret_5d": -10.64,
-          "ret_20d": -10.16,
-          "vol_avg": 510740937.0
+          "price": 19.65,
+          "ret_5d": -15.05,
+          "ret_20d": -20.45,
+          "vol_avg": 510578903.0
         },
         "2885.TW": {
           "price": 59.4,
@@ -538,9 +538,9 @@
         }
       },
       "top_member": "00885.TW",
-      "rs_rank_5d": 8,
-      "rs_rank_20d": 7,
-      "rs_momentum": -1
+      "rs_rank_5d": 12,
+      "rs_rank_20d": 9,
+      "rs_momentum": -3
     },
     "美股_AI晶片": {
       "avg_5d": -1.63,
@@ -590,9 +590,9 @@
         }
       },
       "top_member": "MU",
-      "rs_rank_5d": 10,
+      "rs_rank_5d": 9,
       "rs_rank_20d": 15,
-      "rs_momentum": 5
+      "rs_momentum": 6
     },
     "美股_電動車區塊鏈": {
       "avg_5d": -10.78,

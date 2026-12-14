@@ -103,7 +103,7 @@
       "momentum_score": 35,
       "momentum_notes": [
         "ATH",
-        "QQQ+1.3%"
+        "QQQ+1.0%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -142,9 +142,9 @@
     },
     {
       "today": 150.0,
-      "monthly_max_2y": 131.69749450683594,
-      "ratio": 1.1389738321271863,
-      "from_high_pct": 13.897383212718628,
+      "monthly_max_2y": 131.697509765625,
+      "ratio": 1.138973700162949,
+      "from_high_pct": 13.897370016294897,
       "bullish": true,
       "bullish_fast": true,
       "change_pct": 3.4482758620689724,
@@ -296,10 +296,11 @@
       "market_cap_billions": 62.78588928,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 35,
+      "momentum_score": 45,
       "momentum_notes": [
         "ATH",
-        "QQQ+1.3%"
+        "QQQ+1.0%",
+        "IGV+1.5%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -429,7 +430,7 @@
       "momentum_score": 35,
       "momentum_notes": [
         "ATH",
-        "QQQ+1.3%"
+        "QQQ+1.0%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -459,10 +460,11 @@
       "market_cap_billions": 10550.12749312,
       "mcap_pass": true,
       "sitc_net_shares": 998000,
-      "momentum_score": 45,
+      "momentum_score": 55,
       "momentum_notes": [
         "ATH",
-        "QQQ+1.3%",
+        "QQQ+1.0%",
+        "IGV+1.5%",
         "投信+998張"
       ],
       "tier": "⭐",
@@ -759,7 +761,7 @@
       "momentum_score": 35,
       "momentum_notes": [
         "ATH",
-        "QQQ+1.3%"
+        "QQQ+1.0%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -798,9 +800,9 @@
     },
     {
       "today": 150.0,
-      "monthly_max_2y": 131.69749450683594,
-      "ratio": 1.1389738321271863,
-      "from_high_pct": 13.897383212718628,
+      "monthly_max_2y": 131.697509765625,
+      "ratio": 1.138973700162949,
+      "from_high_pct": 13.897370016294897,
       "bullish": true,
       "bullish_fast": true,
       "change_pct": 3.4482758620689724,
@@ -952,10 +954,11 @@
       "market_cap_billions": 62.78588928,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 35,
+      "momentum_score": 45,
       "momentum_notes": [
         "ATH",
-        "QQQ+1.3%"
+        "QQQ+1.0%",
+        "IGV+1.5%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1085,7 +1088,7 @@
       "momentum_score": 35,
       "momentum_notes": [
         "ATH",
-        "QQQ+1.3%"
+        "QQQ+1.0%"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1115,10 +1118,11 @@
       "market_cap_billions": 10550.12749312,
       "mcap_pass": true,
       "sitc_net_shares": 998000,
-      "momentum_score": 45,
+      "momentum_score": 55,
       "momentum_notes": [
         "ATH",
-        "QQQ+1.3%",
+        "QQQ+1.0%",
+        "IGV+1.5%",
         "投信+998張"
       ],
       "tier": "⭐",
@@ -1660,5 +1664,7 @@
   },
   "v4_blocked": true,
   "v44_paused": false,
-  "v45_filtered": []
+  "v45_filtered": [],
+  "intraday_updated": "2026-12-14 15:38",
+  "is_intraday": true
 }

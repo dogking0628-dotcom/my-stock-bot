@@ -1,124 +1,124 @@
 {
-  "total": 1542,
-  "open_count": 1542,
+  "total": 1566,
+  "open_count": 1566,
   "closed_count": 0,
-  "win_rate": 18.3,
-  "big_win_rate": 6.5,
-  "big_loss_rate": 64.8,
-  "avg_return": -15.81,
-  "median_return": -19.17,
+  "win_rate": 15.3,
+  "big_win_rate": 5.4,
+  "big_loss_rate": 73.2,
+  "avg_return": -19.74,
+  "median_return": -25.71,
   "by_stage": {
     "BULL_LATE": {
       "n": 653,
-      "win_rate": 12.4,
-      "avg_ret": -18.1
+      "win_rate": 8.0,
+      "avg_ret": -23.76
     },
     "BULL_MID": {
       "n": 638,
-      "win_rate": 21.6,
-      "avg_ret": -16.15
+      "win_rate": 17.6,
+      "avg_ret": -21.73
     },
     "BULL_ACCEL": {
       "n": 77,
-      "win_rate": 1.3,
-      "avg_ret": -29.03
+      "win_rate": 0.0,
+      "avg_ret": -35.74
     },
     "BULL_PULLBACK": {
       "n": 120,
-      "win_rate": 25.8,
-      "avg_ret": -2.17
+      "win_rate": 20.8,
+      "avg_ret": 5.45
     },
     "BEAR_PULLBACK": {
-      "n": 42,
-      "win_rate": 73.8,
-      "avg_ret": 5.83
+      "n": 66,
+      "win_rate": 72.7,
+      "avg_ret": 8.98
     },
     "CONSOLIDATION": {
       "n": 12,
-      "win_rate": 0.0,
-      "avg_ret": 0.0
+      "win_rate": 16.7,
+      "avg_ret": -1.85
     }
   },
   "by_sector": {
     "半導體_封測設備": {
       "n": 163,
       "win_rate": 0.0,
-      "avg_ret": -37.74
+      "avg_ret": -48.18
     },
     "半導體_IC設計": {
       "n": 168,
-      "win_rate": 22.0,
-      "avg_ret": -5.75
+      "win_rate": 13.7,
+      "avg_ret": -13.54
     },
     "被動元件_載板": {
       "n": 205,
-      "win_rate": 4.4,
-      "avg_ret": -27.38
+      "win_rate": 2.4,
+      "avg_ret": -33.88
     },
     "記憶體_DRAM_NAND": {
       "n": 178,
-      "win_rate": 12.9,
-      "avg_ret": -13.67
+      "win_rate": 1.7,
+      "avg_ret": -29.22
     },
     "觀光電商": {
       "n": 31,
       "win_rate": 0.0,
-      "avg_ret": -38.07
+      "avg_ret": -38.82
     },
     "金融": {
       "n": 8,
       "win_rate": 0.0,
-      "avg_ret": -29.64
+      "avg_ret": -33.64
     },
     "光學_鏡頭": {
       "n": 60,
-      "win_rate": 3.3,
-      "avg_ret": -19.22
+      "win_rate": 1.7,
+      "avg_ret": -23.78
     },
     "機構_散熱": {
       "n": 108,
-      "win_rate": 7.4,
-      "avg_ret": -23.67
+      "win_rate": 0.0,
+      "avg_ret": -32.97
     },
     "AI_伺服器": {
       "n": 90,
-      "win_rate": 2.2,
-      "avg_ret": -26.51
+      "win_rate": 0.0,
+      "avg_ret": -33.15
     },
     "軍工_航太": {
       "n": 72,
       "win_rate": 0.0,
-      "avg_ret": -30.81
+      "avg_ret": -28.79
     },
     "半導體_晶圓代工": {
       "n": 99,
       "win_rate": 0.0,
-      "avg_ret": -26.37
+      "avg_ret": -33.88
     },
     "食品民生": {
-      "n": 58,
-      "win_rate": 15.5,
-      "avg_ret": -5.38
+      "n": 66,
+      "win_rate": 33.3,
+      "avg_ret": -2.51
     },
     "海運_航運": {
       "n": 188,
-      "win_rate": 70.7,
-      "avg_ret": 6.97
+      "win_rate": 62.8,
+      "avg_ret": 4.01
     },
     "AI_散熱電源": {
       "n": 44,
-      "win_rate": 4.5,
-      "avg_ret": -18.88
+      "win_rate": 0.0,
+      "avg_ret": -35.0
     },
     "生技": {
-      "n": 58,
-      "win_rate": 94.8,
-      "avg_ret": 51.09
+      "n": 62,
+      "win_rate": 98.4,
+      "avg_ret": 117.23
     },
     "重電_電網": {
-      "n": 12,
-      "win_rate": 16.7,
-      "avg_ret": -0.1
+      "n": 24,
+      "win_rate": 25.0,
+      "avg_ret": -3.22
     }
   }
 }

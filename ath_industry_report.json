@@ -102,7 +102,6 @@
       "momentum_notes": [
         "量爆價揚",
         "ATH",
-        "QQQ+0.3%",
         "IGV+1.2%",
         "投信+1張"
       ],
@@ -199,10 +198,9 @@
       "market_cap_billions": 6.51910016,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 35,
+      "momentum_score": 30,
       "momentum_notes": [
-        "ATH",
-        "QQQ+0.3%"
+        "ATH"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -394,10 +392,9 @@
       "market_cap_billions": 10550.12749312,
       "mcap_pass": true,
       "sitc_net_shares": 1168000,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "QQQ+0.3%",
         "IGV+1.2%",
         "投信+1,168張"
       ],
@@ -493,10 +490,9 @@
       "market_cap_billions": 33.98867968,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 35,
+      "momentum_score": 30,
       "momentum_notes": [
-        "ATH",
-        "QQQ+0.3%"
+        "ATH"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -526,10 +522,9 @@
       "market_cap_billions": 92.45348864,
       "mcap_pass": false,
       "sitc_net_shares": -5000,
-      "momentum_score": 35,
+      "momentum_score": 30,
       "momentum_notes": [
-        "ATH",
-        "QQQ+0.3%"
+        "ATH"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -856,7 +851,6 @@
       "momentum_notes": [
         "量爆價揚",
         "ATH",
-        "QQQ+0.3%",
         "IGV+1.2%",
         "投信+1張"
       ],
@@ -953,10 +947,9 @@
       "market_cap_billions": 6.51910016,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 35,
+      "momentum_score": 30,
       "momentum_notes": [
-        "ATH",
-        "QQQ+0.3%"
+        "ATH"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1148,10 +1141,9 @@
       "market_cap_billions": 10550.12749312,
       "mcap_pass": true,
       "sitc_net_shares": 1168000,
-      "momentum_score": 55,
+      "momentum_score": 50,
       "momentum_notes": [
         "ATH",
-        "QQQ+0.3%",
         "IGV+1.2%",
         "投信+1,168張"
       ],
@@ -1247,10 +1239,9 @@
       "market_cap_billions": 33.98867968,
       "mcap_pass": false,
       "sitc_net_shares": 0,
-      "momentum_score": 35,
+      "momentum_score": 30,
       "momentum_notes": [
-        "ATH",
-        "QQQ+0.3%"
+        "ATH"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1280,10 +1271,9 @@
       "market_cap_billions": 92.45348864,
       "mcap_pass": false,
       "sitc_net_shares": -5000,
-      "momentum_score": 35,
+      "momentum_score": 30,
       "momentum_notes": [
-        "ATH",
-        "QQQ+0.3%"
+        "ATH"
       ],
       "tier": "⭐",
       "next_day_prob": "<70%"
@@ -1785,5 +1775,7 @@
   },
   "v4_blocked": true,
   "v44_paused": false,
-  "v45_filtered": []
+  "v45_filtered": [],
+  "intraday_updated": "2026-12-15 20:18",
+  "is_intraday": true
 }

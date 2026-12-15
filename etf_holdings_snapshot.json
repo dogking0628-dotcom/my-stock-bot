@@ -1,181 +1,206 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "etfs": {
   "00981A": {
    "2330": {
     "name": "台積電",
-    "shares": 13249.0,
-    "weight": 11.84
+    "shares": 20213.0,
+    "weight": 15.8
    },
    "2454": {
     "name": "聯發科",
-    "shares": 5365.0,
-    "weight": 7.92
+    "shares": 6315.0,
+    "weight": 8.65
    },
    "3017": {
     "name": "奇鋐",
-    "shares": 6615.0,
-    "weight": 7.72
+    "shares": 7736.0,
+    "weight": 8.01
    },
    "2383": {
     "name": "台光電",
-    "shares": 4328.0,
-    "weight": 7.63
+    "shares": 4259.0,
+    "weight": 5.79
    },
    "3037": {
     "name": "欣興",
-    "shares": 19736.0,
-    "weight": 7.36
-   },
-   "3653": {
-    "name": "健策",
-    "shares": 2511.0,
-    "weight": 5.98
-   },
-   "2327": {
-    "name": "國巨*",
-    "shares": 23509.0,
-    "weight": 4.45
-   },
-   "6223": {
-    "name": "旺矽",
-    "shares": 2502.0,
-    "weight": 4.35
-   },
-   "8046": {
-    "name": "南電",
-    "shares": 8981.0,
-    "weight": 4.03
-   },
-   "2345": {
-    "name": "智邦",
-    "shares": 6339.0,
-    "weight": 3.86
-   },
-   "2308": {
-    "name": "台達電",
-    "shares": 7588.0,
-    "weight": 3.82
-   },
-   "6274": {
-    "name": "台燿",
-    "shares": 7254.0,
-    "weight": 3.46
+    "shares": 19719.0,
+    "weight": 4.8
    },
    "3711": {
     "name": "日月光投控",
-    "shares": 13578.0,
-    "weight": 3.42
+    "shares": 24505.0,
+    "weight": 4.73
    },
-   "2303": {
-    "name": "聯電",
-    "shares": 79679.0,
-    "weight": 3.35
+   "3653": {
+    "name": "健策",
+    "shares": 2553.0,
+    "weight": 4.56
+   },
+   "2345": {
+    "name": "智邦",
+    "shares": 8048.0,
+    "weight": 4.47
+   },
+   "6223": {
+    "name": "旺矽",
+    "shares": 2815.0,
+    "weight": 4.17
+   },
+   "2308": {
+    "name": "台達電",
+    "shares": 8112.0,
+    "weight": 3.24
    },
    "2368": {
     "name": "金像電",
-    "shares": 7644.0,
-    "weight": 2.94
+    "shares": 9208.0,
+    "weight": 3.22
    },
-   "3443": {
-    "name": "創意",
-    "shares": 924.0,
-    "weight": 2.66
-   },
-   "6669": {
-    "name": "緯穎",
-    "shares": 3282.0,
-    "weight": 2.24
+   "2327": {
+    "name": "國巨*",
+    "shares": 23537.0,
+    "weight": 3.01
    },
    "3665": {
     "name": "貿聯-KY",
-    "shares": 2889.0,
-    "weight": 1.77
+    "shares": 4491.0,
+    "weight": 2.81
    },
-   "5274": {
-    "name": "信驊",
-    "shares": 239.0,
-    "weight": 1.44
+   "3443": {
+    "name": "創意",
+    "shares": 1053.0,
+    "weight": 2.02
+   },
+   "6274": {
+    "name": "台燿",
+    "shares": 7328.0,
+    "weight": 2.01
+   },
+   "2303": {
+    "name": "聯電",
+    "shares": 60501.0,
+    "weight": 1.9
+   },
+   "6669": {
+    "name": "緯穎",
+    "shares": 3161.0,
+    "weight": 1.88
    },
    "6805": {
     "name": "富世達",
-    "shares": 1412.0,
-    "weight": 1.27
+    "shares": 1884.0,
+    "weight": 1.15
+   },
+   "3231": {
+    "name": "緯創",
+    "shares": 14322.0,
+    "weight": 0.82
+   },
+   "5274": {
+    "name": "信驊",
+    "shares": 207.0,
+    "weight": 0.75
+   },
+   "8046": {
+    "name": "南電",
+    "shares": 2928.0,
+    "weight": 0.75
    },
    "2449": {
     "name": "京元電子",
-    "shares": 7532.0,
-    "weight": 0.72
-   },
-   "8996": {
-    "name": "高力",
-    "shares": 979.0,
-    "weight": 0.53
+    "shares": 7498.0,
+    "weight": 0.5
    },
    "6510": {
     "name": "精測",
     "shares": 470.0,
-    "weight": 0.5
-   },
-   "3231": {
-    "name": "緯創",
-    "shares": 6070.0,
     "weight": 0.42
+   },
+   "2317": {
+    "name": "鴻海",
+    "shares": 4616.0,
+    "weight": 0.36
+   },
+   "8996": {
+    "name": "高力",
+    "shares": 982.0,
+    "weight": 0.34
    },
    "3264": {
     "name": "欣銓",
-    "shares": 5051.0,
-    "weight": 0.42
+    "shares": 4980.0,
+    "weight": 0.28
    },
    "6271": {
     "name": "同欣電",
-    "shares": 2154.0,
-    "weight": 0.16
+    "shares": 3574.0,
+    "weight": 0.25
    },
-   "4979": {
-    "name": "華星光",
-    "shares": 949.0,
-    "weight": 0.16
+   "2891": {
+    "name": "中信金",
+    "shares": 9327.0,
+    "weight": 0.22
    },
-   "6515": {
-    "name": "穎崴",
-    "shares": 70.0,
-    "weight": 0.12
+   "2618": {
+    "name": "長榮航",
+    "shares": 11679.0,
+    "weight": 0.2
+   },
+   "3105": {
+    "name": "穩懋",
+    "shares": 836.0,
+    "weight": 0.14
    },
    "6191": {
     "name": "精成科",
-    "shares": 4054.0,
-    "weight": 0.12
+    "shares": 4034.0,
+    "weight": 0.1
+   },
+   "6278": {
+    "name": "台表科",
+    "shares": 1585.0,
+    "weight": 0.1
+   },
+   "4979": {
+    "name": "華星光",
+    "shares": 985.0,
+    "weight": 0.1
+   },
+   "6515": {
+    "name": "穎崴",
+    "shares": 73.0,
+    "weight": 0.09
+   },
+   "1560": {
+    "name": "中砂",
+    "shares": 365.0,
+    "weight": 0.09
    },
    "8358": {
     "name": "金居",
-    "shares": 655.0,
-    "weight": 0.1
+    "shares": 610.0,
+    "weight": 0.06
    },
-   "3376": {
-    "name": "新日興",
-    "shares": 1711.0,
-    "weight": 0.09
-   },
-   "8210": {
-    "name": "勤誠",
-    "shares": 296.0,
-    "weight": 0.08
-   },
-   "6187": {
-    "name": "萬潤",
-    "shares": 111.0,
-    "weight": 0.05
+   "1590": {
+    "name": "亞德客-KY",
+    "shares": 87.0,
+    "weight": 0.03
    },
    "2002": {
     "name": "中鋼",
-    "shares": 5511.0,
-    "weight": 0.04
+    "shares": 4743.0,
+    "weight": 0.03
    },
    "2313": {
     "name": "華通",
-    "shares": 525.0,
-    "weight": 0.04
+    "shares": 432.0,
+    "weight": 0.03
+   },
+   "6187": {
+    "name": "萬潤",
+    "shares": 115.0,
+    "weight": 0.03
    },
    "79.94": {
     "name": "79.94",
@@ -187,252 +212,247 @@
    "2330": {
     "name": "台積電",
     "shares": 753.0,
-    "weight": 9.99
+    "weight": 10.37
    },
    "2454": {
     "name": "聯發科",
-    "shares": 249.0,
-    "weight": 5.46
-   },
-   "2059": {
-    "name": "川湖",
-    "shares": 79.0,
-    "weight": 4.27
+    "shares": 265.0,
+    "weight": 6.39
    },
    "2383": {
     "name": "台光電",
-    "shares": 144.0,
-    "weight": 3.77
+    "shares": 233.0,
+    "weight": 5.58
    },
    "1303": {
     "name": "南亞",
-    "shares": 2118.0,
-    "weight": 3.51
+    "shares": 2902.0,
+    "weight": 4.54
    },
-   "3037": {
-    "name": "欣興",
-    "shares": 625.0,
-    "weight": 3.46
-   },
-   "2317": {
-    "name": "鴻海",
-    "shares": 2452.0,
-    "weight": 3.37
+   "2059": {
+    "name": "川湖",
+    "shares": 84.0,
+    "weight": 3.86
    },
    "3653": {
     "name": "健策",
-    "shares": 90.0,
-    "weight": 3.18
+    "shares": 96.0,
+    "weight": 3.02
+   },
+   "2317": {
+    "name": "鴻海",
+    "shares": 2111.0,
+    "weight": 2.9
+   },
+   "3017": {
+    "name": "奇鋐",
+    "shares": 157.0,
+    "weight": 2.86
    },
    "2308": {
     "name": "台達電",
     "shares": 404.0,
-    "weight": 3.02
+    "weight": 2.84
    },
-   "2408": {
-    "name": "南亞科",
-    "shares": 967.0,
-    "weight": 2.46
-   },
-   "3711": {
-    "name": "日月光投控",
-    "shares": 620.0,
-    "weight": 2.32
-   },
-   "3017": {
-    "name": "奇鋐",
-    "shares": 134.0,
-    "weight": 2.32
-   },
-   "3008": {
-    "name": "大立光",
-    "shares": 65.0,
-    "weight": 1.98
-   },
-   "7769": {
-    "name": "鴻勁",
-    "shares": 71.0,
-    "weight": 1.97
-   },
-   "2382": {
-    "name": "廣達",
-    "shares": 1101.0,
-    "weight": 1.96
+   "3037": {
+    "name": "欣興",
+    "shares": 625.0,
+    "weight": 2.68
    },
    "2368": {
     "name": "金像電",
-    "shares": 336.0,
-    "weight": 1.92
-   },
-   "3443": {
-    "name": "創意",
-    "shares": 45.0,
-    "weight": 1.92
-   },
-   "6669": {
-    "name": "緯穎",
-    "shares": 186.0,
-    "weight": 1.88
-   },
-   "5274": {
-    "name": "信驊",
-    "shares": 20.0,
-    "weight": 1.81
-   },
-   "2344": {
-    "name": "華邦電",
-    "shares": 1933.0,
-    "weight": 1.78
-   },
-   "3231": {
-    "name": "緯創",
-    "shares": 1655.0,
-    "weight": 1.7
-   },
-   "8046": {
-    "name": "南電",
-    "shares": 251.0,
-    "weight": 1.67
-   },
-   "2891": {
-    "name": "中信金",
-    "shares": 3912.0,
-    "weight": 1.66
-   },
-   "2376": {
-    "name": "技嘉",
-    "shares": 877.0,
-    "weight": 1.65
-   },
-   "3081": {
-    "name": "聯亞",
-    "shares": 120.0,
-    "weight": 1.59
-   },
-   "6515": {
-    "name": "穎崴",
-    "shares": 61.0,
-    "weight": 1.56
-   },
-   "2303": {
-    "name": "聯電",
-    "shares": 2275.0,
-    "weight": 1.42
-   },
-   "3189": {
-    "name": "景碩",
-    "shares": 266.0,
-    "weight": 1.39
+    "shares": 432.0,
+    "weight": 2.66
    },
    "6213": {
     "name": "聯茂",
-    "shares": 356.0,
-    "weight": 1.37
+    "shares": 970.0,
+    "weight": 2.62
    },
-   "2884": {
-    "name": "玉山金",
-    "shares": 4843.0,
-    "weight": 1.33
-   },
-   "3665": {
-    "name": "貿聯-KY",
-    "shares": 143.0,
-    "weight": 1.3
+   "3711": {
+    "name": "日月光投控",
+    "shares": 771.0,
+    "weight": 2.62
    },
    "3044": {
     "name": "健鼎",
-    "shares": 450.0,
-    "weight": 1.29
+    "shares": 785.0,
+    "weight": 2.41
+   },
+   "2408": {
+    "name": "南亞科",
+    "shares": 1027.0,
+    "weight": 2.1
+   },
+   "3008": {
+    "name": "大立光",
+    "shares": 69.0,
+    "weight": 1.91
+   },
+   "3231": {
+    "name": "緯創",
+    "shares": 1765.0,
+    "weight": 1.78
+   },
+   "2891": {
+    "name": "中信金",
+    "shares": 4139.0,
+    "weight": 1.72
+   },
+   "3443": {
+    "name": "創意",
+    "shares": 48.0,
+    "weight": 1.62
+   },
+   "7769": {
+    "name": "鴻勁",
+    "shares": 75.0,
+    "weight": 1.52
+   },
+   "2344": {
+    "name": "華邦電",
+    "shares": 2062.0,
+    "weight": 1.42
+   },
+   "6669": {
+    "name": "緯穎",
+    "shares": 135.0,
+    "weight": 1.41
+   },
+   "5274": {
+    "name": "信驊",
+    "shares": 21.0,
+    "weight": 1.36
+   },
+   "2382": {
+    "name": "廣達",
+    "shares": 794.0,
+    "weight": 1.33
    },
    "6223": {
     "name": "旺矽",
     "shares": 49.0,
+    "weight": 1.28
+   },
+   "2303": {
+    "name": "聯電",
+    "shares": 2277.0,
     "weight": 1.26
    },
-   "6274": {
-    "name": "台燿",
-    "shares": 177.0,
-    "weight": 1.25
+   "2884": {
+    "name": "玉山金",
+    "shares": 5149.0,
+    "weight": 1.23
    },
-   "3026": {
-    "name": "禾伸堂",
-    "shares": 285.0,
-    "weight": 1.13
+   "2376": {
+    "name": "技嘉",
+    "shares": 741.0,
+    "weight": 1.21
    },
    "8299": {
     "name": "群聯",
-    "shares": 104.0,
-    "weight": 1.12
+    "shares": 111.0,
+    "weight": 1.16
    },
-   "2360": {
-    "name": "致茂",
-    "shares": 110.0,
-    "weight": 1.08
+   "8046": {
+    "name": "南電",
+    "shares": 250.0,
+    "weight": 1.13
    },
-   "3036": {
-    "name": "文曄",
-    "shares": 906.0,
-    "weight": 1.05
+   "3081": {
+    "name": "聯亞",
+    "shares": 120.0,
+    "weight": 1.11
    },
    "2345": {
     "name": "智邦",
     "shares": 100.0,
+    "weight": 0.98
+   },
+   "3036": {
+    "name": "文曄",
+    "shares": 901.0,
+    "weight": 0.95
+   },
+   "3189": {
+    "name": "景碩",
+    "shares": 266.0,
+    "weight": 0.93
+   },
+   "6274": {
+    "name": "台燿",
+    "shares": 186.0,
     "weight": 0.9
+   },
+   "3665": {
+    "name": "貿聯-KY",
+    "shares": 71.0,
+    "weight": 0.78
+   },
+   "2360": {
+    "name": "致茂",
+    "shares": 110.0,
+    "weight": 0.78
    },
    "2327": {
     "name": "國巨*",
     "shares": 320.0,
-    "weight": 0.9
+    "weight": 0.72
+   },
+   "6515": {
+    "name": "穎崴",
+    "shares": 33.0,
+    "weight": 0.72
+   },
+   "3026": {
+    "name": "禾伸堂",
+    "shares": 286.0,
+    "weight": 0.67
    },
    "3264": {
     "name": "欣銓",
-    "shares": 648.0,
-    "weight": 0.8
+    "shares": 646.0,
+    "weight": 0.64
    },
    "6805": {
     "name": "富世達",
     "shares": 54.0,
-    "weight": 0.72
-   },
-   "5904": {
-    "name": "寶雅*",
-    "shares": 1700.0,
-    "weight": 0.69
-   },
-   "7751": {
-    "name": "竑騰",
-    "shares": 90.0,
-    "weight": 0.66
+    "weight": 0.58
    },
    "3293": {
     "name": "鈊象",
     "shares": 110.0,
+    "weight": 0.54
+   },
+   "7751": {
+    "name": "竑騰",
+    "shares": 91.0,
+    "weight": 0.51
+   },
+   "5904": {
+    "name": "寶雅*",
+    "shares": 1196.0,
     "weight": 0.5
-   },
-   "8996": {
-    "name": "高力",
-    "shares": 59.0,
-    "weight": 0.47
-   },
-   "8210": {
-    "name": "勤誠",
-    "shares": 95.0,
-    "weight": 0.38
-   },
-   "6831": {
-    "name": "邁科",
-    "shares": 127.0,
-    "weight": 0.26
-   },
-   "6442": {
-    "name": "光聖",
-    "shares": 38.0,
-    "weight": 0.26
    },
    "3529": {
     "name": "力旺",
-    "shares": 12.0,
-    "weight": 0.17
+    "shares": 39.0,
+    "weight": 0.48
+   },
+   "8996": {
+    "name": "高力",
+    "shares": 57.0,
+    "weight": 0.35
+   },
+   "8210": {
+    "name": "勤誠",
+    "shares": 94.0,
+    "weight": 0.28
+   },
+   "6831": {
+    "name": "邁科",
+    "shares": 130.0,
+    "weight": 0.21
    },
    "82.94": {
     "name": "82.94",
@@ -441,269 +461,254 @@
    }
   },
   "00982A": {
-   "3105": {
-    "name": "穩懋",
-    "shares": 7061.0,
-    "weight": 8.99
+   "2454": {
+    "name": "聯發科",
+    "shares": 957.0,
+    "weight": 9.19
    },
    "2330": {
     "name": "台積電",
     "shares": 1609.0,
-    "weight": 8.4
+    "weight": 8.82
    },
-   "2454": {
-    "name": "聯發科",
-    "shares": 786.0,
-    "weight": 6.78
-   },
-   "6139": {
-    "name": "亞翔",
-    "shares": 3747.0,
-    "weight": 5.25
+   "3105": {
+    "name": "穩懋",
+    "shares": 7057.0,
+    "weight": 8.29
    },
    "6531": {
     "name": "愛普*",
-    "shares": 2299.0,
-    "weight": 3.93
+    "shares": 4634.0,
+    "weight": 6.14
    },
-   "2360": {
-    "name": "致茂",
-    "shares": 952.0,
-    "weight": 3.68
-   },
-   "4958": {
-    "name": "臻鼎-KY",
-    "shares": 3157.0,
-    "weight": 3.38
+   "6139": {
+    "name": "亞翔",
+    "shares": 4019.0,
+    "weight": 6.04
    },
    "3491": {
     "name": "昇達科",
-    "shares": 1179.0,
-    "weight": 3.26
+    "shares": 1331.0,
+    "weight": 5.2
    },
    "2383": {
     "name": "台光電",
-    "shares": 309.0,
-    "weight": 3.18
+    "shares": 369.0,
+    "weight": 3.52
+   },
+   "3017": {
+    "name": "奇鋐",
+    "shares": 470.0,
+    "weight": 3.41
    },
    "6223": {
     "name": "旺矽",
     "shares": 301.0,
-    "weight": 3.06
+    "weight": 3.13
    },
    "3008": {
     "name": "大立光",
-    "shares": 253.0,
-    "weight": 3.03
+    "shares": 270.0,
+    "weight": 2.98
    },
    "2059": {
     "name": "川湖",
-    "shares": 129.0,
-    "weight": 2.74
+    "shares": 151.0,
+    "weight": 2.76
    },
-   "3017": {
-    "name": "奇鋐",
-    "shares": 374.0,
-    "weight": 2.55
-   },
-   "6669": {
-    "name": "緯穎",
-    "shares": 587.0,
-    "weight": 2.34
+   "4958": {
+    "name": "臻鼎-KY",
+    "shares": 2849.0,
+    "weight": 2.61
    },
    "3711": {
     "name": "日月光投控",
-    "shares": 1352.0,
-    "weight": 1.99
-   },
-   "3231": {
-    "name": "緯創",
-    "shares": 4849.0,
-    "weight": 1.96
-   },
-   "6488": {
-    "name": "環球晶",
-    "shares": 1093.0,
-    "weight": 1.82
-   },
-   "2301": {
-    "name": "光寶科",
-    "shares": 3228.0,
-    "weight": 1.71
-   },
-   "2455": {
-    "name": "全新",
-    "shares": 1544.0,
-    "weight": 1.52
-   },
-   "6214": {
-    "name": "精誠",
-    "shares": 3433.0,
-    "weight": 1.52
-   },
-   "3265": {
-    "name": "台星科",
-    "shares": 3367.0,
-    "weight": 1.45
-   },
-   "2395": {
-    "name": "研華",
-    "shares": 961.0,
-    "weight": 1.44
-   },
-   "6213": {
-    "name": "聯茂",
-    "shares": 945.0,
-    "weight": 1.43
-   },
-   "6239": {
-    "name": "力成",
-    "shares": 2412.0,
-    "weight": 1.36
+    "shares": 1891.0,
+    "weight": 2.56
    },
    "6672": {
     "name": "騰輝電子-KY",
-    "shares": 1174.0,
+    "shares": 2481.0,
+    "weight": 2.53
+   },
+   "2368": {
+    "name": "金像電",
+    "shares": 970.0,
+    "weight": 2.38
+   },
+   "6239": {
+    "name": "力成",
+    "shares": 4111.0,
+    "weight": 2.14
+   },
+   "3231": {
+    "name": "緯創",
+    "shares": 5105.0,
+    "weight": 2.05
+   },
+   "3044": {
+    "name": "健鼎",
+    "shares": 1670.0,
+    "weight": 2.04
+   },
+   "7788": {
+    "name": "松川精密",
+    "shares": 2814.0,
+    "weight": 1.58
+   },
+   "6213": {
+    "name": "聯茂",
+    "shares": 1451.0,
+    "weight": 1.56
+   },
+   "2395": {
+    "name": "研華",
+    "shares": 917.0,
     "weight": 1.36
    },
-   "5483": {
-    "name": "中美晶",
-    "shares": 3444.0,
+   "7828": {
+    "name": "創新服務",
+    "shares": 419.0,
+    "weight": 1.35
+   },
+   "啟碁": {
+    "name": "啟碁",
+    "shares": 2580.0,
+    "weight": 1.34
+   },
+   "2455": {
+    "name": "全新",
+    "shares": 1740.0,
     "weight": 1.32
    },
    "2376": {
     "name": "技嘉",
-    "shares": 1756.0,
-    "weight": 1.3
-   },
-   "2303": {
-    "name": "聯電",
-    "shares": 5171.0,
-    "weight": 1.27
-   },
-   "5274": {
-    "name": "信驊",
-    "shares": 36.0,
-    "weight": 1.26
-   },
-   "5425": {
-    "name": "台半",
-    "shares": 6395.0,
-    "weight": 1.21
-   },
-   "8996": {
-    "name": "高力",
-    "shares": 383.0,
-    "weight": 1.21
-   },
-   "6274": {
-    "name": "台燿",
-    "shares": 420.0,
+    "shares": 1799.0,
     "weight": 1.17
    },
-   "2428": {
-    "name": "興勤",
-    "shares": 2285.0,
-    "weight": 1.14
-   },
-   "2467": {
-    "name": "志聖",
-    "shares": 1003.0,
-    "weight": 0.95
+   "8016": {
+    "name": "矽創",
+    "shares": 1974.0,
+    "weight": 1.17
    },
    "6510": {
     "name": "精測",
     "shares": 150.0,
+    "weight": 0.94
+   },
+   "8996": {
+    "name": "高力",
+    "shares": 383.0,
     "weight": 0.93
-   },
-   "3037": {
-    "name": "欣興",
-    "shares": 399.0,
-    "weight": 0.87
-   },
-   "6472": {
-    "name": "保瑞",
-    "shares": 1030.0,
-    "weight": 0.86
    },
    "5536": {
     "name": "聖暉*",
-    "shares": 454.0,
-    "weight": 0.76
+    "shares": 562.0,
+    "weight": 0.89
    },
-   "3583": {
-    "name": "辛耘",
-    "shares": 547.0,
-    "weight": 0.68
+   "2441": {
+    "name": "超豐",
+    "shares": 3376.0,
+    "weight": 0.82
    },
-   "2486": {
-    "name": "一詮",
-    "shares": 1604.0,
-    "weight": 0.68
+   "6274": {
+    "name": "台燿",
+    "shares": 416.0,
+    "weight": 0.8
    },
-   "8070": {
-    "name": "長華*",
-    "shares": 6317.0,
-    "weight": 0.67
-   },
-   "6196": {
-    "name": "帆宣",
-    "shares": 305.0,
-    "weight": 0.36
-   },
-   "2885": {
-    "name": "元大金",
-    "shares": 2189.0,
-    "weight": 0.35
+   "6691": {
+    "name": "洋基工程",
+    "shares": 583.0,
+    "weight": 0.78
    },
    "2377": {
     "name": "微星",
-    "shares": 1009.0,
+    "shares": 2268.0,
+    "weight": 0.72
+   },
+   "6472": {
+    "name": "保瑞",
+    "shares": 1043.0,
+    "weight": 0.69
+   },
+   "3702": {
+    "name": "大聯大",
+    "shares": 3522.0,
+    "weight": 0.68
+   },
+   "3028": {
+    "name": "增你強",
+    "shares": 4999.0,
+    "weight": 0.66
+   },
+   "2467": {
+    "name": "志聖",
+    "shares": 794.0,
+    "weight": 0.5
+   },
+   "1785": {
+    "name": "光洋科",
+    "shares": 2417.0,
+    "weight": 0.49
+   },
+   "2451": {
+    "name": "創見",
+    "shares": 589.0,
     "weight": 0.35
-   },
-   "3617": {
-    "name": "碩天",
-    "shares": 623.0,
-    "weight": 0.33
-   },
-   "3090": {
-    "name": "日電貿",
-    "shares": 978.0,
-    "weight": 0.32
-   },
-   "2476": {
-    "name": "鉅祥",
-    "shares": 1274.0,
-    "weight": 0.31
    },
    "2478": {
     "name": "大毅",
-    "shares": 1291.0,
+    "shares": 1589.0,
+    "weight": 0.34
+   },
+   "2885": {
+    "name": "元大金",
+    "shares": 2202.0,
+    "weight": 0.34
+   },
+   "2327": {
+    "name": "國巨*",
+    "shares": 368.0,
+    "weight": 0.33
+   },
+   "2351": {
+    "name": "順德",
+    "shares": 1116.0,
+    "weight": 0.33
+   },
+   "2316": {
+    "name": "楠梓電",
+    "shares": 1036.0,
+    "weight": 0.32
+   },
+   "3661": {
+    "name": "世芯-KY",
+    "shares": 33.0,
     "weight": 0.31
    },
-   "6640": {
-    "name": "均華",
-    "shares": 144.0,
+   "4749": {
+    "name": "新應材",
+    "shares": 187.0,
     "weight": 0.29
    },
    "6446": {
     "name": "藥華藥",
-    "shares": 42.0,
-    "weight": 0.11
+    "shares": 41.0,
+    "weight": 0.12
+   },
+   "7722": {
+    "name": "LINEPAY",
+    "shares": 106.0,
+    "weight": 0.06
    },
    "6177": {
     "name": "達麗",
-    "shares": 202.0,
+    "shares": 193.0,
     "weight": 0.02
    },
    "3443": {
     "name": "創意",
     "shares": 1.0,
-    "weight": 0.02
-   },
-   "3529": {
-    "name": "力旺",
-    "shares": 2.0,
     "weight": 0.01
    },
    "77.01": {
@@ -715,64 +720,29 @@
  },
  "changes": {
   "00981A": {
-   "new": [
-    {
-     "code": "79.94",
-     "name": "79.94",
-     "shares": 0.0,
-     "weight": 7.97
-    }
-   ],
+   "new": [],
    "added": [],
    "reduced": [],
-   "removed": [
-    {
-     "code": "84.58",
-     "name": "84.58",
-     "shares": 0.0,
-     "weight": 10.49
-    }
-   ]
+   "removed": []
   },
   "00980A": {
-   "new": [
-    {
-     "code": "82.94",
-     "name": "82.94",
-     "shares": 0.0,
-     "weight": 8.48
-    }
-   ],
+   "new": [],
    "added": [],
    "reduced": [],
-   "removed": [
-    {
-     "code": "84.04",
-     "name": "84.04",
-     "shares": 0.0,
-     "weight": 9.86
-    }
-   ]
+   "removed": []
   },
   "00982A": {
    "new": [
     {
-     "code": "77.01",
-     "name": "77.01",
-     "shares": 0.0,
-     "weight": 21.38
+     "code": "啟碁",
+     "name": "啟碁",
+     "shares": 2580.0,
+     "weight": 1.34
     }
    ],
    "added": [],
    "reduced": [],
-   "removed": [
-    {
-     "code": "71.67",
-     "name": "71.67",
-     "shares": 0.0,
-     "weight": 25.53
-    }
-   ]
+   "removed": []
   }
  }
 }

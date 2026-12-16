@@ -6,7 +6,7 @@
   "ref_trading_date": "2026-12-15",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1075,
+  "total_analyzed": 1077,
   "exact_ath": [
     {
       "today": 91.9000015258789,
@@ -97,11 +97,10 @@
       "market_cap_billions": 62.78588928,
       "mcap_pass": false,
       "sitc_net_shares": 1000,
-      "momentum_score": 100,
+      "momentum_score": 90,
       "momentum_notes": [
         "量爆價揚",
         "ATH",
-        "IGV+0.6%",
         "投信+1張"
       ],
       "tier": "⭐⭐⭐",
@@ -238,9 +237,9 @@
     },
     {
       "today": 147.5,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.119990805160233,
-      "from_high_pct": 11.999080516023298,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.1199909349250665,
+      "from_high_pct": 11.999093492506653,
       "bullish": true,
       "bullish_fast": false,
       "change_pct": -1.6666666666666718,
@@ -391,10 +390,9 @@
       "market_cap_billions": 10550.12749312,
       "mcap_pass": true,
       "sitc_net_shares": 1168000,
-      "momentum_score": 50,
+      "momentum_score": 40,
       "momentum_notes": [
         "ATH",
-        "IGV+0.6%",
         "投信+1,168張"
       ],
       "tier": "⭐",
@@ -639,7 +637,7 @@
       "ma5": 138.6,
       "ma20": 137.86992721557618,
       "ma60": 131.67142270406086,
-      "ma200": 123.74655902862548,
+      "ma200": 123.74655941009522,
       "gap_up": false,
       "close_near_high": false,
       "long_red": false,
@@ -845,11 +843,10 @@
       "market_cap_billions": 62.78588928,
       "mcap_pass": false,
       "sitc_net_shares": 1000,
-      "momentum_score": 100,
+      "momentum_score": 90,
       "momentum_notes": [
         "量爆價揚",
         "ATH",
-        "IGV+0.6%",
         "投信+1張"
       ],
       "tier": "⭐⭐⭐",
@@ -986,9 +983,9 @@
     },
     {
       "today": 147.5,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.119990805160233,
-      "from_high_pct": 11.999080516023298,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.1199909349250665,
+      "from_high_pct": 11.999093492506653,
       "bullish": true,
       "bullish_fast": false,
       "change_pct": -1.6666666666666718,
@@ -1139,10 +1136,9 @@
       "market_cap_billions": 10550.12749312,
       "mcap_pass": true,
       "sitc_net_shares": 1168000,
-      "momentum_score": 50,
+      "momentum_score": 40,
       "momentum_notes": [
         "ATH",
-        "IGV+0.6%",
         "投信+1,168張"
       ],
       "tier": "⭐",
@@ -1387,7 +1383,7 @@
       "ma5": 138.6,
       "ma20": 137.86992721557618,
       "ma60": 131.67142270406086,
-      "ma200": 123.74655902862548,
+      "ma200": 123.74655941009522,
       "gap_up": false,
       "close_near_high": false,
       "long_red": false,
@@ -1774,6 +1770,6 @@
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2026-12-16 00:43",
+  "intraday_updated": "2026-12-16 01:08",
   "is_intraday": true
 }

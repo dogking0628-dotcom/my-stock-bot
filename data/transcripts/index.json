@@ -15178,7 +15178,7 @@
   "V712fV9c8G8": {
     "status": "error",
     "error": "ERROR: [youtube] V712fV9c8G8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-    "fetched_at": "2026-12-14T02:19"
+    "fetched_at": "2026-12-16T04:56"
   },
   "WQ-G66ilU4A": {
     "status": "error",
@@ -15206,14 +15206,23 @@
     "fetched_at": "2026-12-13T02:32"
   },
   "KJrmag502II": {
-    "status": "error",
-    "error": "ERROR: [youtube] KJrmag502II: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-    "fetched_at": "2026-12-15T08:13"
+    "title": "機器人ETF遍地開花！2027實體AI爆發，誰能搶下最大商機？鎖定【懂產業 看先探】。",
+    "channel": "先探i投資",
+    "upload_date": "20261215",
+    "duration": 284,
+    "url": "https://www.youtube.com/watch?v=KJrmag502II",
+    "fetched_at": "2026-12-16T04:55",
+    "status": "ok",
+    "lang": "zh-TW",
+    "source": "人工字幕",
+    "file": "20261215_KJrmag502II.md",
+    "paragraphs": 4,
+    "chars": 1633
   },
   "xmnyTWCItUQ": {
     "status": "error",
     "error": "ERROR: [youtube] xmnyTWCItUQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-    "fetched_at": "2026-12-15T08:13"
+    "fetched_at": "2026-12-16T04:55"
   },
   "nrb87J58UiE": {
     "status": "error",
@@ -15223,6 +15232,21 @@
   "zme4GX5_ao0": {
     "status": "error",
     "error": "ERROR: [youtube] zme4GX5_ao0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-    "fetched_at": "2026-12-15T08:13"
+    "fetched_at": "2026-12-16T04:56"
+  },
+  "0SoCE2Aky1k": {
+    "status": "error",
+    "error": "ERROR: [youtube] 0SoCE2Aky1k: This video is available to this channel's members on level: 先探鐵粉 (or any higher level). Join this channel to get access to members-only content and other exclusive perks.",
+    "fetched_at": "2026-12-16T04:55"
+  },
+  "1DlAxG_HZv0": {
+    "status": "error",
+    "error": "ERROR: [youtube] 1DlAxG_HZv0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+    "fetched_at": "2026-12-16T04:55"
+  },
+  "Z4j0bhGXFjc": {
+    "status": "error",
+    "error": "ERROR: [youtube] Z4j0bhGXFjc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+    "fetched_at": "2026-12-16T04:56"
   }
 }

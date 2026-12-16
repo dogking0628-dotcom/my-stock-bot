@@ -6,7 +6,7 @@
   "ref_trading_date": "2026-12-16",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1076,
+  "total_analyzed": 1077,
   "exact_ath": [
     {
       "today": 101.0,
@@ -173,9 +173,9 @@
     },
     {
       "today": 150.5,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.142770279163492,
-      "from_high_pct": 14.277027916349194,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.1427704115676103,
+      "from_high_pct": 14.277041156761028,
       "bullish": true,
       "bullish_fast": true,
       "change_pct": 2.033898305084736,
@@ -762,9 +762,9 @@
     },
     {
       "today": 150.5,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.142770279163492,
-      "from_high_pct": 14.277027916349194,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.1427704115676103,
+      "from_high_pct": 14.277041156761028,
       "bullish": true,
       "bullish_fast": true,
       "change_pct": 2.033898305084736,
@@ -1219,7 +1219,7 @@
       "ma5": 138.5,
       "ma20": 137.95280532836915,
       "ma60": 131.9279047648112,
-      "ma200": 123.81669822692871,
+      "ma200": 123.81669780731201,
       "gap_up": false,
       "close_near_high": false,
       "long_red": false,
@@ -1428,9 +1428,9 @@
     },
     {
       "today": 22.549999237060547,
-      "monthly_max_2y": 23.001928329467773,
-      "ratio": 0.9803525562755423,
-      "from_high_pct": -1.9647443724457703,
+      "monthly_max_2y": 23.001930236816406,
+      "ratio": 0.9803524749834904,
+      "from_high_pct": -1.964752501650957,
       "bullish": true,
       "bullish_fast": false,
       "change_pct": 0.0,
@@ -1565,5 +1565,7 @@
   },
   "v4_blocked": true,
   "v44_paused": false,
-  "v45_filtered": []
+  "v45_filtered": [],
+  "intraday_updated": "2026-12-16 12:21",
+  "is_intraday": true
 }

@@ -26888,6 +26888,118 @@
       "current_price": 204.5,
       "current_return": 0.0,
       "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-16",
+      "ticker": "4174.TWO",
+      "name": "浩鼎",
+      "sector": "生技",
+      "pick_price": 105.5,
+      "stage": "BEAR_PULLBACK",
+      "reason": "生技 強勢(+36.1) + 個股 5d+16.4% + 有 CB",
+      "cb_codes": [
+        "417405"
+      ],
+      "max_price": 105.5,
+      "current_price": 105.5,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-16",
+      "ticker": "6753.TW",
+      "name": "龍德造船",
+      "sector": "軍工_航太",
+      "pick_price": 118.0,
+      "stage": "BEAR_PULLBACK",
+      "reason": "軍工_航太 強勢(+0.9) + 個股 5d+10.8% + 有 CB",
+      "cb_codes": [
+        "675305"
+      ],
+      "max_price": 118.0,
+      "current_price": 118.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-16",
+      "ticker": "8033.TW",
+      "name": "雷虎",
+      "sector": "軍工_航太",
+      "pick_price": 124.5,
+      "stage": "BEAR_PULLBACK",
+      "reason": "軍工_航太 強勢(+0.9) + 個股 5d+10.7% + 有 CB",
+      "cb_codes": [
+        "803307"
+      ],
+      "max_price": 124.5,
+      "current_price": 124.5,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-16",
+      "ticker": "1519.TW",
+      "name": "華城",
+      "sector": "重電_電網",
+      "pick_price": 531.0,
+      "stage": "BEAR_PULLBACK",
+      "reason": "重電_電網 強勢(+0.6) + 個股 5d+7.8% + 有 CB",
+      "cb_codes": [
+        "151907"
+      ],
+      "max_price": 531.0,
+      "current_price": 531.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-16",
+      "ticker": "2634.TW",
+      "name": "漢翔",
+      "sector": "軍工_航太",
+      "pick_price": 51.9,
+      "stage": "BEAR_PULLBACK",
+      "reason": "軍工_航太 強勢(+0.9) + 個股 5d+3.0% + 有 CB",
+      "cb_codes": [
+        "263406"
+      ],
+      "max_price": 51.9,
+      "current_price": 51.9,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-16",
+      "ticker": "1503.TW",
+      "name": "士電",
+      "sector": "重電_電網",
+      "pick_price": 160.5,
+      "stage": "BEAR_PULLBACK",
+      "reason": "重電_電網 強勢(+0.6) + 個股 5d+0.3% + 有 CB",
+      "cb_codes": [
+        "150305"
+      ],
+      "max_price": 160.5,
+      "current_price": 160.5,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-16",
+      "ticker": "1513.TW",
+      "name": "中興電",
+      "sector": "重電_電網",
+      "pick_price": 134.5,
+      "stage": "BEAR_PULLBACK",
+      "reason": "重電_電網 強勢(+0.6) + 個股 5d-1.5% + 有 CB",
+      "cb_codes": [
+        "151306"
+      ],
+      "max_price": 134.5,
+      "current_price": 134.5,
+      "current_return": 0.0,
+      "days_held": 0
     }
   ],
   "closed_picks": []

@@ -6,7 +6,7 @@
   "ref_trading_date": "2026-12-18",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1076,
+  "total_analyzed": 1077,
   "exact_ath": [
     {
       "today": 516.0,
@@ -2043,15 +2043,15 @@
   "top_industry": "資訊服務",
   "market_regime": {
     "today": 90.0,
-    "ma200": 97.62088668823242,
-    "ma20": 91.48000030517578,
-    "ext_pct": -7.8066149025780796,
+    "ma200": 97.67131660461426,
+    "ma20": 91.75500030517578,
+    "ext_pct": -7.854216438658968,
     "in_stage2": false,
     "below_ma20": true
   },
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2026-12-18 06:33",
+  "intraday_updated": "2026-12-18 10:47",
   "is_intraday": true
 }

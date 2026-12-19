@@ -27112,6 +27112,119 @@
       "current_price": 134.5,
       "current_return": 0.0,
       "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-18",
+      "ticker": "4174.TWO",
+      "name": "浩鼎",
+      "sector": "生技",
+      "pick_price": 111.0,
+      "stage": "BEAR_PULLBACK",
+      "reason": "生技 強勢(+59.0) + 個股 5d+11.4% + 有 CB",
+      "cb_codes": [
+        "417405"
+      ],
+      "max_price": 111.0,
+      "current_price": 111.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-18",
+      "ticker": "3702.TW",
+      "name": "大聯大",
+      "sector": "被動元件_載板",
+      "pick_price": 84.7,
+      "stage": "BEAR_PULLBACK",
+      "reason": "被動元件_載板 強勢(+14.9) + 個股 5d+4.3% + 有 CB",
+      "cb_codes": [
+        "370206"
+      ],
+      "max_price": 84.7,
+      "current_price": 84.7,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-18",
+      "ticker": "2344.TW",
+      "name": "華邦電",
+      "sector": "記憶體_DRAM_NAND",
+      "pick_price": 112.5,
+      "stage": "BEAR_PULLBACK",
+      "reason": "記憶體_DRAM_NAND 強勢(+11.6) + 個股 5d+3.2% + 有 CB",
+      "cb_codes": [
+        "234410",
+        "234411"
+      ],
+      "max_price": 112.5,
+      "current_price": 112.5,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-18",
+      "ticker": "6658.TW",
+      "name": "聯策",
+      "sector": "被動元件_載板",
+      "pick_price": 158.0,
+      "stage": "BEAR_PULLBACK",
+      "reason": "被動元件_載板 強勢(+14.9) + 個股 5d+1.9% + 有 CB",
+      "cb_codes": [
+        "665805"
+      ],
+      "max_price": 158.0,
+      "current_price": 158.0,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-18",
+      "ticker": "2492.TW",
+      "name": "華新科",
+      "sector": "被動元件_載板",
+      "pick_price": 240.5,
+      "stage": "BEAR_PULLBACK",
+      "reason": "被動元件_載板 強勢(+14.9) + 個股 5d+1.7% + 有 CB",
+      "cb_codes": [
+        "249207"
+      ],
+      "max_price": 240.5,
+      "current_price": 240.5,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-18",
+      "ticker": "2408.TW",
+      "name": "南亞科",
+      "sector": "記憶體_DRAM_NAND",
+      "pick_price": 317.5,
+      "stage": "BEAR_PULLBACK",
+      "reason": "記憶體_DRAM_NAND 強勢(+11.6) + 個股 5d-2.3% + 有 CB",
+      "cb_codes": [
+        "240807"
+      ],
+      "max_price": 317.5,
+      "current_price": 317.5,
+      "current_return": 0.0,
+      "days_held": 0
+    },
+    {
+      "pick_date": "2026-12-18",
+      "ticker": "8299.TWO",
+      "name": "群聯",
+      "sector": "記憶體_DRAM_NAND",
+      "pick_price": 1560.0,
+      "stage": "BEAR_PULLBACK",
+      "reason": "記憶體_DRAM_NAND 強勢(+11.6) + 個股 5d-2.4% + 有 CB",
+      "cb_codes": [
+        "829902"
+      ],
+      "max_price": 1560.0,
+      "current_price": 1560.0,
+      "current_return": 0.0,
+      "days_held": 0
     }
   ],
   "closed_picks": []

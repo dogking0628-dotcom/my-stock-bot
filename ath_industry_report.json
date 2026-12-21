@@ -20,7 +20,7 @@
   "ref_trading_date": "2026-12-21",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1075,
+  "total_analyzed": 1076,
   "exact_ath": [
     {
       "today": 567.0,
@@ -2222,6 +2222,6 @@
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2026-12-21 07:14",
+  "intraday_updated": "2026-12-21 12:17",
   "is_intraday": true
 }

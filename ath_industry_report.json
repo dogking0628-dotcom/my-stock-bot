@@ -20,7 +20,7 @@
   "ref_trading_date": "2026-12-22",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1075,
+  "total_analyzed": 1076,
   "exact_ath": [
     {
       "today": 614.0,
@@ -155,9 +155,9 @@
     },
     {
       "today": 172.5,
-      "monthly_max_2y": 131.69749450683594,
-      "ratio": 1.3098199069462644,
-      "from_high_pct": 30.98199069462644,
+      "monthly_max_2y": 131.697509765625,
+      "ratio": 1.3098197551873911,
+      "from_high_pct": 30.981975518739112,
       "bullish": true,
       "bullish_fast": true,
       "change_pct": 0.5830903790087438,
@@ -1143,9 +1143,9 @@
     },
     {
       "today": 172.5,
-      "monthly_max_2y": 131.69749450683594,
-      "ratio": 1.3098199069462644,
-      "from_high_pct": 30.98199069462644,
+      "monthly_max_2y": 131.697509765625,
+      "ratio": 1.3098197551873911,
+      "from_high_pct": 30.981975518739112,
       "bullish": true,
       "bullish_fast": true,
       "change_pct": 0.5830903790087438,
@@ -2134,6 +2134,6 @@
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2026-12-22 07:33",
+  "intraday_updated": "2026-12-22 12:01",
   "is_intraday": true
 }

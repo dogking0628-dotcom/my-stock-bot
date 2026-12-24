@@ -6,7 +6,7 @@
   "ref_trading_date": "2026-12-24",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1075,
+  "total_analyzed": 1077,
   "exact_ath": [
     {
       "today": 688.0,
@@ -1089,7 +1089,7 @@
       "ma5": 135.9,
       "ma20": 137.725,
       "ma60": 133.33298416137694,
-      "ma200": 124.16646709442139,
+      "ma200": 124.16646755218505,
       "gap_up": true,
       "close_near_high": true,
       "long_red": false,
@@ -2260,6 +2260,11 @@
       "bullish_count": 1
     },
     {
+      "industry": "食品",
+      "count": 3,
+      "bullish_count": 2
+    },
+    {
       "industry": "油電燃氣",
       "count": 3,
       "bullish_count": 0
@@ -2273,11 +2278,6 @@
       "industry": "金融保險",
       "count": 2,
       "bullish_count": 1
-    },
-    {
-      "industry": "食品",
-      "count": 2,
-      "bullish_count": 2
     },
     {
       "industry": "電子零組件",
@@ -2338,15 +2338,15 @@
   "top_industry": "資訊服務",
   "market_regime": {
     "today": 89.25,
-    "ma200": 97.80273445129394,
-    "ma20": 91.60500030517578,
-    "ext_pct": -8.7448827471723,
+    "ma200": 97.8533251953125,
+    "ma20": 91.44250030517578,
+    "ext_pct": -8.792062178919824,
     "in_stage2": false,
     "below_ma20": true
   },
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2026-12-24 07:24",
+  "intraday_updated": "2026-12-24 11:55",
   "is_intraday": true
 }

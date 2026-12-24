@@ -1,650 +1,650 @@
 {
-  "date": "2026-12-22 19:58",
+  "date": "2026-12-23 19:40",
   "market_position": "BEAR_PULLBACK",
   "sector_results": {
     "半導體_晶圓代工": {
-      "avg_5d": 7.07,
-      "avg_20d": 5.52,
+      "avg_5d": 8.78,
+      "avg_20d": -5.83,
       "member_count": 3,
       "members": {
         "2330.TW": {
-          "price": 2195.0,
-          "ret_5d": 7.07,
-          "ret_20d": 8.49,
-          "vol_avg": 35336285.0
+          "price": 2145.0,
+          "ret_5d": 7.25,
+          "ret_20d": -3.49,
+          "vol_avg": 32573497.0
         },
         "2303.TW": {
-          "price": 88.6,
-          "ret_5d": 7.39,
-          "ret_20d": 0.34,
-          "vol_avg": 105810642.0
+          "price": 85.9,
+          "ret_5d": 7.78,
+          "ret_20d": -11.53,
+          "vol_avg": 99591998.0
         },
         "5347.TWO": {
-          "price": 118.5,
-          "ret_5d": 6.76,
-          "ret_20d": 7.73,
-          "vol_avg": 11061807.0
+          "price": 118.0,
+          "ret_5d": 11.32,
+          "ret_20d": -2.48,
+          "vol_avg": 10329324.0
         }
       },
-      "top_member": "2303.TW",
+      "top_member": "5347.TWO",
+      "rs_rank_5d": 14,
+      "rs_rank_20d": 18,
+      "rs_momentum": 4
+    },
+    "半導體_IC設計": {
+      "avg_5d": 11.34,
+      "avg_20d": 6.34,
+      "member_count": 4,
+      "members": {
+        "2454.TW": {
+          "price": 3730.0,
+          "ret_5d": 11.18,
+          "ret_20d": -7.9,
+          "vol_avg": 9468038.0
+        },
+        "3034.TW": {
+          "price": 445.0,
+          "ret_5d": 4.22,
+          "ret_20d": 2.18,
+          "vol_avg": 2491924.0
+        },
+        "3035.TW": {
+          "price": 199.5,
+          "ret_5d": 18.4,
+          "ret_20d": 12.08,
+          "vol_avg": 8054849.0
+        },
+        "3443.TW": {
+          "price": 6700.0,
+          "ret_5d": 11.57,
+          "ret_20d": 19.01,
+          "vol_avg": 2342912.0
+        }
+      },
+      "top_member": "3035.TW",
+      "rs_rank_5d": 8,
+      "rs_rank_20d": 7,
+      "rs_momentum": -1
+    },
+    "半導體_封測設備": {
+      "avg_5d": 11.89,
+      "avg_20d": -0.12,
+      "member_count": 4,
+      "members": {
+        "2449.TW": {
+          "price": 170.0,
+          "ret_5d": 12.58,
+          "ret_20d": -1.45,
+          "vol_avg": 24367855.0
+        },
+        "6488.TWO": {
+          "price": 550.0,
+          "ret_5d": 16.28,
+          "ret_20d": 8.7,
+          "vol_avg": 7554041.0
+        },
+        "6196.TW": {
+          "price": 304.0,
+          "ret_5d": 3.23,
+          "ret_20d": -9.93,
+          "vol_avg": 1066367.0
+        },
+        "6147.TWO": {
+          "price": 138.0,
+          "ret_5d": 15.48,
+          "ret_20d": 2.22,
+          "vol_avg": 17007350.0
+        }
+      },
+      "top_member": "6488.TWO",
+      "rs_rank_5d": 7,
+      "rs_rank_20d": 13,
+      "rs_momentum": 6
+    },
+    "記憶體_DRAM_NAND": {
+      "avg_5d": 9.17,
+      "avg_20d": -1.01,
+      "member_count": 3,
+      "members": {
+        "2408.TW": {
+          "price": 288.5,
+          "ret_5d": 3.59,
+          "ret_20d": -6.63,
+          "vol_avg": 43792538.0
+        },
+        "2344.TW": {
+          "price": 104.0,
+          "ret_5d": 11.23,
+          "ret_20d": -0.95,
+          "vol_avg": 73340503.0
+        },
+        "8299.TWO": {
+          "price": 1600.0,
+          "ret_5d": 12.68,
+          "ret_20d": 4.54,
+          "vol_avg": 3753560.0
+        }
+      },
+      "top_member": "8299.TWO",
       "rs_rank_5d": 12,
       "rs_rank_20d": 14,
       "rs_momentum": 2
     },
-    "半導體_IC設計": {
-      "avg_5d": 10.68,
-      "avg_20d": 15.2,
-      "member_count": 4,
-      "members": {
-        "2454.TW": {
-          "price": 3830.0,
-          "ret_5d": 11.01,
-          "ret_20d": 3.93,
-          "vol_avg": 10140333.0
-        },
-        "3034.TW": {
-          "price": 448.0,
-          "ret_5d": 2.17,
-          "ret_20d": 3.94,
-          "vol_avg": 2659450.0
-        },
-        "3035.TW": {
-          "price": 200.0,
-          "ret_5d": 15.94,
-          "ret_20d": 20.12,
-          "vol_avg": 8127076.0
-        },
-        "3443.TW": {
-          "price": 6800.0,
-          "ret_5d": 13.62,
-          "ret_20d": 32.81,
-          "vol_avg": 2279188.0
-        }
-      },
-      "top_member": "3035.TW",
-      "rs_rank_5d": 7,
-      "rs_rank_20d": 5,
-      "rs_momentum": -2
-    },
-    "半導體_封測設備": {
-      "avg_5d": 10.13,
-      "avg_20d": 12.45,
-      "member_count": 4,
-      "members": {
-        "2449.TW": {
-          "price": 176.0,
-          "ret_5d": 10.69,
-          "ret_20d": 12.1,
-          "vol_avg": 27034813.0
-        },
-        "6488.TWO": {
-          "price": 569.0,
-          "ret_5d": 15.89,
-          "ret_20d": 23.56,
-          "vol_avg": 7674585.0
-        },
-        "6196.TW": {
-          "price": 310.5,
-          "ret_5d": 2.31,
-          "ret_20d": 1.14,
-          "vol_avg": 1069926.0
-        },
-        "6147.TWO": {
-          "price": 139.0,
-          "ret_5d": 11.65,
-          "ret_20d": 13.01,
-          "vol_avg": 16951802.0
-        }
-      },
-      "top_member": "6488.TWO",
-      "rs_rank_5d": 9,
-      "rs_rank_20d": 7,
-      "rs_momentum": -2
-    },
-    "記憶體_DRAM_NAND": {
-      "avg_5d": 6.19,
-      "avg_20d": 8.31,
-      "member_count": 3,
-      "members": {
-        "2408.TW": {
-          "price": 299.5,
-          "ret_5d": 4.54,
-          "ret_20d": 6.58,
-          "vol_avg": 43543972.0
-        },
-        "2344.TW": {
-          "price": 103.5,
-          "ret_5d": 7.37,
-          "ret_20d": 8.38,
-          "vol_avg": 74472364.0
-        },
-        "8299.TWO": {
-          "price": 1530.0,
-          "ret_5d": 6.66,
-          "ret_20d": 9.97,
-          "vol_avg": 4054011.0
-        }
-      },
-      "top_member": "2344.TW",
-      "rs_rank_5d": 13,
-      "rs_rank_20d": 12,
-      "rs_momentum": -1
-    },
     "AI_伺服器": {
-      "avg_5d": 10.38,
-      "avg_20d": 7.4,
+      "avg_5d": 12.39,
+      "avg_20d": -2.45,
       "member_count": 5,
       "members": {
         "2382.TW": {
-          "price": 285.5,
-          "ret_5d": 7.74,
-          "ret_20d": 11.09,
-          "vol_avg": 13342266.0
+          "price": 286.5,
+          "ret_5d": 10.83,
+          "ret_20d": 1.42,
+          "vol_avg": 13353115.0
         },
         "2376.TW": {
-          "price": 238.0,
-          "ret_5d": 13.88,
-          "ret_20d": -5.93,
-          "vol_avg": 10106569.0
+          "price": 246.0,
+          "ret_5d": 20.59,
+          "ret_20d": -11.51,
+          "vol_avg": 10200153.0
         },
         "3231.TW": {
-          "price": 152.5,
-          "ret_5d": 4.1,
-          "ret_20d": 2.69,
-          "vol_avg": 27698059.0
+          "price": 148.0,
+          "ret_5d": 4.96,
+          "ret_20d": -9.2,
+          "vol_avg": 26941348.0
         },
         "6669.TW": {
-          "price": 1675.0,
-          "ret_5d": 20.07,
-          "ret_20d": 21.82,
-          "vol_avg": 5161408.0
+          "price": 1625.0,
+          "ret_5d": 18.61,
+          "ret_20d": 7.62,
+          "vol_avg": 5237797.0
         },
         "4938.TW": {
-          "price": 84.9,
-          "ret_5d": 6.13,
-          "ret_20d": 7.33,
-          "vol_avg": 6069965.0
+          "price": 84.3,
+          "ret_5d": 6.98,
+          "ret_20d": -0.59,
+          "vol_avg": 5764269.0
         }
       },
-      "top_member": "6669.TW",
-      "rs_rank_5d": 8,
-      "rs_rank_20d": 13,
-      "rs_momentum": 5
+      "top_member": "2376.TW",
+      "rs_rank_5d": 6,
+      "rs_rank_20d": 16,
+      "rs_momentum": 10
     },
     "AI_散熱電源": {
-      "avg_5d": 12.25,
-      "avg_20d": 8.59,
+      "avg_5d": 10.84,
+      "avg_20d": -6.05,
       "member_count": 2,
       "members": {
         "3017.TW": {
-          "price": 2485.0,
-          "ret_5d": 6.42,
-          "ret_20d": 5.07,
-          "vol_avg": 3546655.0
+          "price": 2345.0,
+          "ret_5d": 6.35,
+          "ret_20d": -9.81,
+          "vol_avg": 3259337.0
         },
         "2308.TW": {
-          "price": 1110.0,
-          "ret_5d": 18.09,
-          "ret_20d": 12.12,
-          "vol_avg": 16818083.0
+          "price": 1060.0,
+          "ret_5d": 15.34,
+          "ret_20d": -2.3,
+          "vol_avg": 15462535.0
         }
       },
       "top_member": "2308.TW",
-      "rs_rank_5d": 2,
-      "rs_rank_20d": 10,
-      "rs_momentum": 8
+      "rs_rank_5d": 9,
+      "rs_rank_20d": 19,
+      "rs_momentum": 10
     },
     "被動元件_載板": {
-      "avg_5d": 11.71,
-      "avg_20d": 24.13,
+      "avg_5d": 9.18,
+      "avg_20d": 13.78,
       "member_count": 3,
       "members": {
         "2492.TW": {
-          "price": 232.0,
-          "ret_5d": 11.81,
-          "ret_20d": 20.21,
-          "vol_avg": 17342352.0
+          "price": 222.5,
+          "ret_5d": 4.71,
+          "ret_20d": 4.95,
+          "vol_avg": 17124682.0
         },
         "3702.TW": {
-          "price": 86.1,
-          "ret_5d": 7.62,
-          "ret_20d": 14.34,
-          "vol_avg": 15443249.0
+          "price": 85.7,
+          "ret_5d": 8.89,
+          "ret_20d": 10.3,
+          "vol_avg": 16314566.0
         },
         "6658.TW": {
-          "price": 158.5,
-          "ret_5d": 15.69,
-          "ret_20d": 37.83,
-          "vol_avg": 341839.0
+          "price": 159.5,
+          "ret_5d": 13.93,
+          "ret_20d": 26.09,
+          "vol_avg": 339379.0
         }
       },
       "top_member": "6658.TW",
-      "rs_rank_5d": 5,
-      "rs_rank_20d": 2,
-      "rs_momentum": -3
+      "rs_rank_5d": 11,
+      "rs_rank_20d": 3,
+      "rs_momentum": -8
     },
     "光學_鏡頭": {
-      "avg_5d": 7.5,
-      "avg_20d": 12.41,
+      "avg_5d": 9.17,
+      "avg_20d": 6.63,
       "member_count": 3,
       "members": {
         "3008.TW": {
-          "price": 4225.0,
-          "ret_5d": 7.92,
-          "ret_20d": 16.71,
-          "vol_avg": 1634626.0
+          "price": 4155.0,
+          "ret_5d": 7.23,
+          "ret_20d": 4.4,
+          "vol_avg": 1452432.0
         },
         "3019.TW": {
-          "price": 123.5,
-          "ret_5d": 12.79,
-          "ret_20d": 13.3,
-          "vol_avg": 3254725.0
+          "price": 127.5,
+          "ret_5d": 16.97,
+          "ret_20d": 11.84,
+          "vol_avg": 3182137.0
         },
         "2385.TW": {
-          "price": 96.6,
-          "ret_5d": 1.79,
-          "ret_20d": 7.21,
-          "vol_avg": 1965351.0
+          "price": 96.4,
+          "ret_5d": 3.32,
+          "ret_20d": 3.66,
+          "vol_avg": 1944250.0
         }
       },
       "top_member": "3019.TW",
-      "rs_rank_5d": 11,
-      "rs_rank_20d": 8,
-      "rs_momentum": -3
+      "rs_rank_5d": 13,
+      "rs_rank_20d": 6,
+      "rs_momentum": -7
     },
     "機構_散熱": {
-      "avg_5d": 3.15,
-      "avg_20d": 5.29,
+      "avg_5d": 3.31,
+      "avg_20d": -7.84,
       "member_count": 2,
       "members": {
         "2421.TW": {
-          "price": 124.5,
-          "ret_5d": 5.96,
-          "ret_20d": 6.87,
-          "vol_avg": 935419.0
+          "price": 123.0,
+          "ret_5d": 7.89,
+          "ret_20d": -3.91,
+          "vol_avg": 891689.0
         },
         "2059.TW": {
-          "price": 5850.0,
-          "ret_5d": 0.34,
-          "ret_20d": 3.72,
-          "vol_avg": 648946.0
+          "price": 5470.0,
+          "ret_5d": -1.26,
+          "ret_20d": -11.77,
+          "vol_avg": 607107.0
         }
       },
       "top_member": "2421.TW",
-      "rs_rank_5d": 18,
-      "rs_rank_20d": 15,
-      "rs_momentum": -3
+      "rs_rank_5d": 19,
+      "rs_rank_20d": 20,
+      "rs_momentum": 1
     },
     "軍工_航太": {
-      "avg_5d": 9.41,
-      "avg_20d": 18.12,
+      "avg_5d": 10.4,
+      "avg_20d": 20.86,
       "member_count": 3,
       "members": {
         "2634.TW": {
-          "price": 54.7,
-          "ret_5d": 5.19,
-          "ret_20d": 16.88,
-          "vol_avg": 8231729.0
+          "price": 56.6,
+          "ret_5d": 8.22,
+          "ret_20d": 16.22,
+          "vol_avg": 9236854.0
         },
         "6753.TW": {
-          "price": 119.0,
-          "ret_5d": 9.68,
-          "ret_20d": 19.0,
-          "vol_avg": 909709.0
+          "price": 125.0,
+          "ret_5d": 9.65,
+          "ret_20d": 19.62,
+          "vol_avg": 985954.0
         },
         "8033.TW": {
-          "price": 131.5,
-          "ret_5d": 13.36,
-          "ret_20d": 18.47,
-          "vol_avg": 4460414.0
+          "price": 144.5,
+          "ret_5d": 13.33,
+          "ret_20d": 26.75,
+          "vol_avg": 5159116.0
         }
       },
       "top_member": "8033.TW",
       "rs_rank_5d": 10,
-      "rs_rank_20d": 4,
-      "rs_momentum": -6
+      "rs_rank_20d": 2,
+      "rs_momentum": -8
     },
     "重電_電網": {
-      "avg_5d": 13.09,
-      "avg_20d": 22.21,
+      "avg_5d": 13.56,
+      "avg_20d": 11.09,
       "member_count": 3,
       "members": {
         "1513.TW": {
           "price": 140.0,
-          "ret_5d": 4.48,
-          "ret_20d": 5.66,
-          "vol_avg": 1335927.0
+          "ret_5d": 6.46,
+          "ret_20d": -0.36,
+          "vol_avg": 1292762.0
         },
         "1519.TW": {
-          "price": 619.0,
-          "ret_5d": 27.5,
-          "ret_20d": 45.65,
-          "vol_avg": 1899207.0
+          "price": 603.0,
+          "ret_5d": 24.84,
+          "ret_20d": 28.98,
+          "vol_avg": 1931972.0
         },
         "1503.TW": {
-          "price": 169.5,
-          "ret_5d": 7.28,
-          "ret_20d": 15.31,
-          "vol_avg": 799800.0
+          "price": 169.0,
+          "ret_5d": 9.39,
+          "ret_20d": 4.64,
+          "vol_avg": 764801.0
         }
       },
       "top_member": "1519.TW",
-      "rs_rank_5d": 1,
-      "rs_rank_20d": 3,
+      "rs_rank_5d": 2,
+      "rs_rank_20d": 4,
       "rs_momentum": 2
     },
     "海運_航運": {
-      "avg_5d": 5.05,
-      "avg_20d": 9.6,
+      "avg_5d": 6.94,
+      "avg_20d": 3.32,
       "member_count": 4,
       "members": {
         "2603.TW": {
-          "price": 262.0,
-          "ret_5d": 4.17,
-          "ret_20d": 11.73,
-          "vol_avg": 16078435.0
+          "price": 259.5,
+          "ret_5d": 5.06,
+          "ret_20d": 0.97,
+          "vol_avg": 14874069.0
         },
         "2615.TW": {
-          "price": 104.0,
-          "ret_5d": 4.0,
-          "ret_20d": 8.22,
-          "vol_avg": 18677310.0
+          "price": 105.0,
+          "ret_5d": 7.25,
+          "ret_20d": 8.14,
+          "vol_avg": 17618239.0
         },
         "2609.TW": {
-          "price": 60.3,
-          "ret_5d": 5.79,
-          "ret_20d": 10.64,
-          "vol_avg": 11333511.0
+          "price": 60.8,
+          "ret_5d": 7.61,
+          "ret_20d": 7.99,
+          "vol_avg": 10860337.0
         },
         "2618.TW": {
-          "price": 47.65,
-          "ret_5d": 6.24,
-          "ret_20d": 7.81,
-          "vol_avg": 47339268.0
+          "price": 46.75,
+          "ret_5d": 7.84,
+          "ret_20d": -3.81,
+          "vol_avg": 47467218.0
         }
       },
       "top_member": "2618.TW",
-      "rs_rank_5d": 14,
-      "rs_rank_20d": 9,
-      "rs_momentum": -5
+      "rs_rank_5d": 16,
+      "rs_rank_20d": 10,
+      "rs_momentum": -6
     },
     "金融": {
-      "avg_5d": 1.85,
-      "avg_20d": -2.25,
+      "avg_5d": 3.9,
+      "avg_20d": -11.52,
       "member_count": 4,
       "members": {
         "2885.TW": {
-          "price": 60.1,
-          "ret_5d": 3.62,
-          "ret_20d": 2.91,
-          "vol_avg": 26149799.0
+          "price": 58.9,
+          "ret_5d": 7.09,
+          "ret_20d": -8.26,
+          "vol_avg": 24751154.0
         },
         "2891.TW": {
-          "price": 55.3,
-          "ret_5d": -3.32,
-          "ret_20d": -13.32,
-          "vol_avg": 104790484.0
+          "price": 55.1,
+          "ret_5d": -0.36,
+          "ret_20d": -21.17,
+          "vol_avg": 112105536.0
         },
         "2850.TW": {
-          "price": 144.5,
-          "ret_5d": 2.12,
-          "ret_20d": -4.3,
-          "vol_avg": 535048.0
+          "price": 143.0,
+          "ret_5d": 3.62,
+          "ret_20d": -12.27,
+          "vol_avg": 547220.0
         },
         "6005.TW": {
-          "price": 24.15,
-          "ret_5d": 5.0,
-          "ret_20d": 5.69,
-          "vol_avg": 3619398.0
+          "price": 24.0,
+          "ret_5d": 5.26,
+          "ret_20d": -4.38,
+          "vol_avg": 3374446.0
         }
       },
-      "top_member": "6005.TW",
-      "rs_rank_5d": 20,
+      "top_member": "2885.TW",
+      "rs_rank_5d": 18,
       "rs_rank_20d": 21,
-      "rs_momentum": 1
+      "rs_momentum": 3
     },
     "生技": {
-      "avg_5d": 3.43,
-      "avg_20d": 83.13,
+      "avg_5d": 26.19,
+      "avg_20d": 95.43,
       "member_count": 1,
       "members": {
         "4174.TWO": {
-          "price": 120.5,
-          "ret_5d": 3.43,
-          "ret_20d": 83.13,
-          "vol_avg": 2152447.0
+          "price": 132.5,
+          "ret_5d": 26.19,
+          "ret_20d": 95.43,
+          "vol_avg": 2094403.0
         }
       },
       "top_member": "4174.TWO",
-      "rs_rank_5d": 17,
+      "rs_rank_5d": 1,
       "rs_rank_20d": 1,
-      "rs_momentum": -16
+      "rs_momentum": 0
     },
     "景氣循環": {
-      "avg_5d": 0.7,
-      "avg_20d": 1.3,
+      "avg_5d": 1.52,
+      "avg_20d": -2.52,
       "member_count": 3,
       "members": {
         "2002.TW": {
-          "price": 17.55,
-          "ret_5d": 2.63,
-          "ret_20d": 4.15,
-          "vol_avg": 26221153.0
+          "price": 17.4,
+          "ret_5d": 2.65,
+          "ret_20d": -0.85,
+          "vol_avg": 24986330.0
         },
         "1308.TW": {
-          "price": 10.95,
-          "ret_5d": -1.79,
-          "ret_20d": -1.79,
-          "vol_avg": 858908.0
+          "price": 10.9,
+          "ret_5d": -0.91,
+          "ret_20d": -3.54,
+          "vol_avg": 836155.0
         },
         "1722.TW": {
-          "price": 36.35,
-          "ret_5d": 1.25,
-          "ret_20d": 1.54,
-          "vol_avg": 1894498.0
+          "price": 36.55,
+          "ret_5d": 2.81,
+          "ret_20d": -3.18,
+          "vol_avg": 1776047.0
         }
       },
-      "top_member": "2002.TW",
+      "top_member": "1722.TW",
       "rs_rank_5d": 21,
-      "rs_rank_20d": 19,
-      "rs_momentum": -2
+      "rs_rank_20d": 17,
+      "rs_momentum": -4
     },
     "食品民生": {
-      "avg_5d": -1.31,
-      "avg_20d": 1.89,
+      "avg_5d": -1.62,
+      "avg_20d": -1.58,
       "member_count": 2,
       "members": {
         "1216.TW": {
-          "price": 77.4,
-          "ret_5d": -1.4,
-          "ret_20d": 2.52,
-          "vol_avg": 12761140.0
+          "price": 77.2,
+          "ret_5d": -1.53,
+          "ret_20d": -0.26,
+          "vol_avg": 11440054.0
         },
         "2912.TW": {
-          "price": 202.0,
-          "ret_5d": -1.22,
-          "ret_20d": 1.25,
-          "vol_avg": 2395607.0
+          "price": 201.0,
+          "ret_5d": -1.71,
+          "ret_20d": -2.9,
+          "vol_avg": 2222058.0
         }
       },
-      "top_member": "2912.TW",
+      "top_member": "1216.TW",
       "rs_rank_5d": 22,
-      "rs_rank_20d": 18,
-      "rs_momentum": -4
+      "rs_rank_20d": 15,
+      "rs_momentum": -7
     },
     "觀光電商": {
-      "avg_5d": 11.81,
-      "avg_20d": 14.69,
+      "avg_5d": 13.23,
+      "avg_20d": 5.45,
       "member_count": 1,
       "members": {
         "8454.TW": {
           "price": 222.5,
-          "ret_5d": 11.81,
-          "ret_20d": 14.69,
-          "vol_avg": 410171.0
+          "ret_5d": 13.23,
+          "ret_20d": 5.45,
+          "vol_avg": 423760.0
         }
       },
       "top_member": "8454.TW",
       "rs_rank_5d": 3,
-      "rs_rank_20d": 6,
-      "rs_momentum": 3
+      "rs_rank_20d": 8,
+      "rs_momentum": 5
     },
     "ETF_大盤": {
-      "avg_5d": 2.73,
-      "avg_20d": 4.04,
+      "avg_5d": 2.78,
+      "avg_20d": 0.22,
       "member_count": 7,
       "members": {
         "0050.TW": {
-          "price": 90.0,
-          "ret_5d": 4.47,
-          "ret_20d": 6.57,
-          "vol_avg": 163281778.0
+          "price": 90.45,
+          "ret_5d": 3.91,
+          "ret_20d": 3.97,
+          "vol_avg": 169429704.0
         },
         "0056.TW": {
-          "price": 44.97,
-          "ret_5d": -0.07,
-          "ret_20d": 1.49,
-          "vol_avg": 49255996.0
+          "price": 45.23,
+          "ret_5d": 1.59,
+          "ret_20d": -0.37,
+          "vol_avg": 47915169.0
         },
         "00646.TW": {
-          "price": 74.8,
-          "ret_5d": 2.12,
-          "ret_20d": 1.01,
-          "vol_avg": 2681122.0
+          "price": 76.65,
+          "ret_5d": 3.72,
+          "ret_20d": 4.36,
+          "vol_avg": 2452552.0
         },
         "00885.TW": {
-          "price": 16.95,
-          "ret_5d": -0.35,
-          "ret_20d": -1.8,
-          "vol_avg": 2474342.0
+          "price": 16.64,
+          "ret_5d": -3.26,
+          "ret_20d": -5.02,
+          "vol_avg": 2442750.0
         },
         "00940.TW": {
-          "price": 11.15,
-          "ret_5d": 2.86,
-          "ret_20d": 5.46,
-          "vol_avg": 10309807.0
+          "price": 11.45,
+          "ret_5d": 5.24,
+          "ret_20d": 6.0,
+          "vol_avg": 9796241.0
         },
         "00981A.TW": {
-          "price": 20.75,
-          "ret_5d": 6.48,
-          "ret_20d": 12.61,
-          "vol_avg": 462687556.0
+          "price": 20.05,
+          "ret_5d": 1.19,
+          "ret_20d": 0.89,
+          "vol_avg": 378247084.0
         },
         "2885.TW": {
-          "price": 60.1,
-          "ret_5d": 3.62,
-          "ret_20d": 2.91,
-          "vol_avg": 26149799.0
+          "price": 58.9,
+          "ret_5d": 7.09,
+          "ret_20d": -8.26,
+          "vol_avg": 24751154.0
         }
       },
-      "top_member": "00981A.TW",
-      "rs_rank_5d": 19,
-      "rs_rank_20d": 16,
-      "rs_momentum": -3
+      "top_member": "2885.TW",
+      "rs_rank_5d": 20,
+      "rs_rank_20d": 12,
+      "rs_momentum": -8
     },
     "美股_AI晶片": {
-      "avg_5d": 11.07,
-      "avg_20d": 0.4,
+      "avg_5d": 13.12,
+      "avg_20d": 2.23,
       "member_count": 3,
       "members": {
         "NVDA": {
-          "price": 135.18,
-          "ret_5d": 13.39,
-          "ret_20d": -17.97,
-          "vol_avg": 282114281.0
+          "price": 138.93,
+          "ret_5d": 16.54,
+          "ret_20d": -15.69,
+          "vol_avg": 281501859.0
         },
         "AVGO": {
-          "price": 387.52,
-          "ret_5d": 10.94,
-          "ret_20d": 23.82,
-          "vol_avg": 35052571.0
+          "price": 396.15,
+          "ret_5d": 13.41,
+          "ret_20d": 26.58,
+          "vol_avg": 34876755.0
         },
         "TSM": {
-          "price": 345.57,
-          "ret_5d": 8.87,
-          "ret_20d": -4.66,
-          "vol_avg": 14045075.0
+          "price": 347.3,
+          "ret_5d": 9.42,
+          "ret_20d": -4.19,
+          "vol_avg": 13932331.0
         }
       },
       "top_member": "NVDA",
-      "rs_rank_5d": 6,
-      "rs_rank_20d": 20,
-      "rs_momentum": 14
+      "rs_rank_5d": 4,
+      "rs_rank_20d": 11,
+      "rs_momentum": 7
     },
     "美股_記憶體": {
-      "avg_5d": 3.75,
-      "avg_20d": 3.1,
+      "avg_5d": 4.17,
+      "avg_20d": 3.5,
       "member_count": 2,
       "members": {
         "MU": {
-          "price": 768.21,
-          "ret_5d": 3.36,
-          "ret_20d": 8.55,
-          "vol_avg": 40036679.0
+          "price": 767.87,
+          "ret_5d": 3.31,
+          "ret_20d": 8.5,
+          "vol_avg": 39857695.0
         },
         "SNDK": {
-          "price": 85.65,
-          "ret_5d": 4.13,
-          "ret_20d": -2.35,
-          "vol_avg": 113096081.0
+          "price": 86.39,
+          "ret_5d": 5.04,
+          "ret_20d": -1.5,
+          "vol_avg": 112242100.0
         }
       },
       "top_member": "SNDK",
-      "rs_rank_5d": 16,
-      "rs_rank_20d": 17,
-      "rs_momentum": 1
+      "rs_rank_5d": 17,
+      "rs_rank_20d": 9,
+      "rs_momentum": -8
     },
     "美股_電動車區塊鏈": {
-      "avg_5d": 4.89,
-      "avg_20d": -14.62,
+      "avg_5d": 7.75,
+      "avg_20d": -12.6,
       "member_count": 2,
       "members": {
         "TSLA": {
-          "price": 391.81,
-          "ret_5d": 7.0,
-          "ret_20d": 1.65,
-          "vol_avg": 35009352.0
+          "price": 394.38,
+          "ret_5d": 7.7,
+          "ret_20d": 2.31,
+          "vol_avg": 35055808.0
         },
         "MSTR": {
-          "price": 58.34,
-          "ret_5d": 2.78,
-          "ret_20d": -30.88,
-          "vol_avg": 36898212.0
+          "price": 61.18,
+          "ret_5d": 7.79,
+          "ret_20d": -27.51,
+          "vol_avg": 37017189.0
         }
       },
-      "top_member": "TSLA",
+      "top_member": "MSTR",
       "rs_rank_5d": 15,
       "rs_rank_20d": 22,
       "rs_momentum": 7
     },
     "美股_其他": {
-      "avg_5d": 11.8,
-      "avg_20d": 8.44,
+      "avg_5d": 12.58,
+      "avg_20d": 9.26,
       "member_count": 3,
       "members": {
         "GOOG": {
-          "price": 285.24,
-          "ret_5d": 10.17,
-          "ret_20d": 2.12,
-          "vol_avg": 23946215.0
+          "price": 285.41,
+          "ret_5d": 10.23,
+          "ret_20d": 2.18,
+          "vol_avg": 23839517.0
         },
         "PLTR": {
-          "price": 204.32,
-          "ret_5d": 14.81,
-          "ret_20d": 28.21,
-          "vol_avg": 19507022.0
+          "price": 207.39,
+          "ret_5d": 16.54,
+          "ret_20d": 30.14,
+          "vol_avg": 19378718.0
         },
         "INTC": {
-          "price": 56.67,
-          "ret_5d": 10.42,
-          "ret_20d": -5.02,
-          "vol_avg": 98576586.0
+          "price": 56.94,
+          "ret_5d": 10.96,
+          "ret_20d": -4.55,
+          "vol_avg": 97706634.0
         }
       },
       "top_member": "PLTR",
-      "rs_rank_5d": 4,
-      "rs_rank_20d": 11,
-      "rs_momentum": 7
+      "rs_rank_5d": 5,
+      "rs_rank_20d": 5,
+      "rs_momentum": 0
     }
   },
   "selection": {
@@ -653,18 +653,18 @@
     "leaders": [
       [
         "生技",
-        83.13,
+        95.43,
         "4174.TWO"
       ],
       [
-        "被動元件_載板",
-        24.13,
-        "6658.TW"
+        "軍工_航太",
+        20.86,
+        "8033.TW"
       ],
       [
-        "重電_電網",
-        22.21,
-        "1519.TW"
+        "被動元件_載板",
+        13.78,
+        "6658.TW"
       ]
     ]
   }

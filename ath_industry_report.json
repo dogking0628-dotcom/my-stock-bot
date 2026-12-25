@@ -1,7 +1,7 @@
 {
   "timestamp": "2026-12-25",
   "tangle_breakout": [],
-  "trade_date": "2026-12-25",
+  "trade_date": "2026-12-28",
   "data_date": "2026-12-24",
   "ref_trading_date": "2026-12-24",
   "patched_bars": 0,
@@ -1093,7 +1093,7 @@
       "ma5": 135.9,
       "ma20": 137.725,
       "ma60": 133.33298416137694,
-      "ma200": 124.16646755218505,
+      "ma200": 124.16646709442139,
       "gap_up": true,
       "close_near_high": true,
       "long_red": false,
@@ -2354,6 +2354,6 @@
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2026-12-25 04:54",
+  "intraday_updated": "2026-12-25 07:40",
   "is_intraday": true
 }

@@ -1093,7 +1093,7 @@
       "ma5": 135.9,
       "ma20": 137.725,
       "ma60": 133.33298416137694,
-      "ma200": 124.16646709442139,
+      "ma200": 124.16646755218505,
       "gap_up": true,
       "close_near_high": true,
       "long_red": false,
@@ -2354,6 +2354,6 @@
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2026-12-25 04:08",
+  "intraday_updated": "2026-12-25 04:54",
   "is_intraday": true
 }

@@ -8,7 +8,9 @@ Market Thermometer — 台股市場溫度計
 ② 87MA 雙指數強弱：加權(^TWII) / 櫃買(^TWOII) 是否 > 87 日均線
    雙上=🟢雙多頭 / 大上小下=🟡大強小弱 / 大下小上=🟡小強大弱 / 雙下=🔴雙空頭
 
-輸出 market_thermometer.json 給 V2/V4.3 picker 附加顯示
+④ VIX 資訊層旗標：≥30 恐慌 / ≥40 恐慌極值 → 核心桶/翻倍池加碼時機提示（不是訊號、不是賣點；見 backtest_vix.md）
+
+輸出 market_thermometer.json 給 V2/V4.6 picker 附加顯示
 """
 import sys, io, os, json, urllib.request
 import datetime as dt
@@ -167,9 +169,18 @@ def main():
     except Exception as e:
         print(f"  breadth fail: {type(e).__name__}")
 
+    vix = None
+    try:
+        print("[4/4] VIX 資訊層旗標...")
+        vix = fetch_vix()
+        if vix: print(f"  VIX {vix['close']} {vix['flag']}")
+    except Exception as e:
+        print(f"  vix fail: {type(e).__name__}")
+
     out = {
         "date": dt.date.today().isoformat(),
         "top50_breadth": breadth,
+        "vix": vix,
         "turnover": {
             "twse_date_roc": tdate,
             "twse_amount": twse_amt,
@@ -183,6 +194,42 @@ def main():
     with io.open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(f"💾 已輸出 {OUT_PATH}")
+
+
+# ── ④ VIX 資訊層旗標（2026-12-26 回測 backtest_vix.md：VIX≥30/40 後 12 個月勝率 75%/88% → 只當「核心桶/翻倍池可加碼」旗標；
+#      VIX≤14 後 12 個月仍 +12% → 不是賣點。純資訊層，不進任何進出場規則。）
+VIX_HIGH, VIX_PANIC, VIX_LOW = 30.0, 40.0, 14.0
+
+
+def classify_vix(close, high_20d=None):
+    if close is None:
+        return None, ""
+    if close >= VIX_PANIC:
+        return "🟣 恐慌極值", "資訊層旗標：核心桶/翻倍池加碼時機（回測 ≥40 後 12 個月勝率 88%）；不是 V4.6 訊號"
+    if close >= VIX_HIGH:
+        return "🟠 恐慌", "資訊層旗標：核心桶/翻倍池加碼時機（回測 ≥30 後 12 個月勝率 75%）；不是 V4.6 訊號"
+    if high_20d is not None and high_20d >= VIX_HIGH:
+        return "🟡 恐慌退潮中", f"近 20 日高 {high_20d:.0f}，旗標剛熄；回測顯示退潮後仍偏多"
+    if close <= VIX_LOW:
+        return "⚪ 低波動", "回測：VIX≤14 不是賣點（之後 12 個月中位 +12%）"
+    return "⚪ 正常", ""
+
+
+def fetch_vix():
+    """^VIX 最新收盤與近 20 日高；失敗回 None（不影響其他項目）"""
+    import yfinance as yf
+    df = yf.download("^VIX", period="3mo", auto_adjust=False, progress=False, threads=False)
+    if hasattr(df.columns, "levels"):
+        df.columns = [c[0] if isinstance(c, tuple) else c for c in df.columns]
+    df = df.dropna(subset=["Close"])
+    if len(df) < 2:
+        return None
+    close = float(df["Close"].iloc[-1]); prev = float(df["Close"].iloc[-2])
+    high20 = float(df["High"].tail(20).max()) if "High" in df else float(df["Close"].tail(20).max())
+    flag, note = classify_vix(close, high20)
+    return {"date": df.index[-1].strftime("%Y-%m-%d"), "close": round(close, 2), "prev": round(prev, 2),
+            "high_20d": round(high20, 2), "flag": flag, "note": note,
+            "thresholds": {"high": VIX_HIGH, "panic": VIX_PANIC, "low": VIX_LOW}}
 
 
 def build_block(data=None):
@@ -216,6 +263,11 @@ def build_block(data=None):
         lines.append(f"  加權{s1}87MA({twii['gap_pct']:+.0f}%)"
                      f" 櫃買{s2}87MA({twoii['gap_pct']:+.0f}%)"
                      f" → {m.get('strength','')}")
+    v = data.get("vix")
+    if v and v.get("close") is not None:
+        lines.append(f"  VIX {v['close']:.1f} {v.get('flag','')}".rstrip())
+        if v.get("note"):
+            lines.append(f"  ↳ {v['note']}")
     return "\n".join(lines) if len(lines) > 1 else None
 
 

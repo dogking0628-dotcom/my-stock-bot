@@ -66,7 +66,7 @@ def read_text(p, limit=None):
 def system_snapshot():
     snap = {}
     th = load_json(ROOT / "market_thermometer.json", {})
-    snap["market_thermometer"] = {k: th.get(k) for k in ("date", "turnover", "ma87", "top50_breadth")}
+    snap["market_thermometer"] = {k: th.get(k) for k in ("date", "turnover", "ma87", "top50_breadth", "vix")}
     ath = load_json(ROOT / "ath_industry_report.json", {})
     snap["ath_report"] = {
         "data_date": ath.get("data_date"), "market_regime": ath.get("market_regime"),

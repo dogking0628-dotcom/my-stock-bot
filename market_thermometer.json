@@ -1,9 +1,22 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "top50_breadth": {
   "count": 0,
   "total": 50,
   "codes": []
+ },
+ "vix": {
+  "date": "2026-12-24",
+  "close": 14.82,
+  "prev": 15.68,
+  "high_20d": 27.95,
+  "flag": "⚪ 正常",
+  "note": "",
+  "thresholds": {
+   "high": 30.0,
+   "panic": 40.0,
+   "low": 14.0
+  }
  },
  "turnover": {
   "twse_date_roc": "115/12/24",

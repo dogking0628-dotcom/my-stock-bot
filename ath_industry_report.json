@@ -144,9 +144,9 @@
     },
     {
       "today": 170.5,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.2946334391852186,
-      "from_high_pct": 29.463343918521858,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.2946335891845684,
+      "from_high_pct": 29.46335891845684,
       "bullish": true,
       "bullish_fast": true,
       "change_pct": 3.963414634146334,
@@ -1616,9 +1616,9 @@
     },
     {
       "today": 170.5,
-      "monthly_max_2y": 131.697509765625,
-      "ratio": 1.2946334391852186,
-      "from_high_pct": 29.463343918521858,
+      "monthly_max_2y": 131.69749450683594,
+      "ratio": 1.2946335891845684,
+      "from_high_pct": 29.46335891845684,
       "bullish": true,
       "bullish_fast": true,
       "change_pct": 3.963414634146334,
@@ -2621,6 +2621,6 @@
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2026-12-29 08:19",
+  "intraday_updated": "2026-12-29 13:01",
   "is_intraday": true
 }

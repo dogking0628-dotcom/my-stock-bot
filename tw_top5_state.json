@@ -1,4 +1,35 @@
 {
-  "date": "2026-12-29",
-  "stocks": {}
+  "date": "2026-12-30",
+  "stocks": {
+    "2321": {
+      "name": "東訊",
+      "score": 95,
+      "close": 36.45000076293945,
+      "category": "high"
+    },
+    "2480": {
+      "name": "敦陽科",
+      "score": 85,
+      "close": 232.5,
+      "category": "high"
+    },
+    "6214": {
+      "name": "精誠",
+      "score": 77,
+      "close": 237.0,
+      "category": "high"
+    },
+    "6614": {
+      "name": "資拓宏宇",
+      "score": 64,
+      "close": 88.4000015258789,
+      "category": "medium"
+    },
+    "7765": {
+      "name": "中華資安",
+      "score": 57,
+      "close": 777.0,
+      "category": "medium"
+    }
+  }
 }

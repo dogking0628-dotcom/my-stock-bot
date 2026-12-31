@@ -1,85 +1,19 @@
 {
-  "timestamp": "2026-12-30",
+  "timestamp": "2026-12-31",
   "strategy": "V2 原版 (實測 OOS PF 1.83 / 主回測 PF 1.69, 抗崩盤強·常空手)",
   "top_industries": [
     {
       "industry": "資訊服務",
       "count": 6,
       "bullish_count": 6
-    }
-  ],
-  "picks": [
-    {
-      "today": 232.5,
-      "monthly_max_2y": 184.5,
-      "ratio": 1.2601626016260163,
-      "from_high_pct": 26.016260162601633,
-      "bullish": true,
-      "bullish_fast": true,
-      "change_pct": 9.92907801418439,
-      "vol_ratio": 2.319953578495948,
-      "rsi": 74.07407407407408,
-      "ma5": 209.7,
-      "ma20": 196.75,
-      "ma60": 185.10833333333332,
-      "ma200": 159.6558267211914,
-      "gap_up": true,
-      "close_near_high": true,
-      "long_red": true,
-      "tangle": null,
-      "ticker": "2480",
-      "name": "敦陽科",
-      "industry": "資訊服務",
-      "industry_strong": true,
-      "market_cap_billions": 159.0082048,
-      "mcap_pass": true,
-      "sitc_net_shares": 326989,
-      "momentum_score": 100,
-      "momentum_notes": [
-        "跳空缺口",
-        "ATH",
-        "族群同步",
-        "投信+327張"
-      ],
-      "tier": "⭐⭐⭐",
-      "next_day_prob": "≥85%",
-      "_score": 117.13
     },
     {
-      "today": 237.0,
-      "monthly_max_2y": 201.0,
-      "ratio": 1.1791044776119404,
-      "from_high_pct": 17.910447761194035,
-      "bullish": true,
-      "bullish_fast": true,
-      "change_pct": 9.976798143851507,
-      "vol_ratio": 1.5307111361397445,
-      "rsi": 73.77049180327869,
-      "ma5": 227.5,
-      "ma20": 197.65,
-      "ma60": 191.1,
-      "ma200": 155.92122356414794,
-      "gap_up": false,
-      "close_near_high": true,
-      "long_red": true,
-      "tangle": null,
-      "ticker": "6214",
-      "name": "精誠",
-      "industry": "資訊服務",
-      "industry_strong": true,
-      "market_cap_billions": 314.79549952,
-      "mcap_pass": true,
-      "sitc_net_shares": -68726,
-      "momentum_score": 50,
-      "momentum_notes": [
-        "ATH",
-        "族群同步"
-      ],
-      "tier": "⭐",
-      "next_day_prob": "<70%",
-      "_score": 109.03
+      "industry": "居家生活",
+      "count": 5,
+      "bullish_count": 5
     }
   ],
+  "picks": [],
   "params": {
     "top_industries": 2,
     "vol_ratio_min": 1.5,

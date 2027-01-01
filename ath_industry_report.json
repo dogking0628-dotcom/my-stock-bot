@@ -481,7 +481,7 @@
       "ma5": 202.5,
       "ma20": 197.00933609008788,
       "ma60": 193.42193984985352,
-      "ma200": 193.97149757385253,
+      "ma200": 193.9714974975586,
       "gap_up": false,
       "close_near_high": true,
       "long_red": true,
@@ -2098,7 +2098,7 @@
       "ma5": 202.5,
       "ma20": 197.00933609008788,
       "ma60": 193.42193984985352,
-      "ma200": 193.97149757385253,
+      "ma200": 193.9714974975586,
       "gap_up": false,
       "close_near_high": true,
       "long_red": true,
@@ -2756,6 +2756,6 @@
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2027-01-01 01:08",
+  "intraday_updated": "2027-01-01 02:09",
   "is_intraday": true
 }

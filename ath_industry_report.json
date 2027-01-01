@@ -1,12 +1,12 @@
 {
   "timestamp": "2027-01-01",
   "tangle_breakout": [],
-  "trade_date": "2027-01-01",
+  "trade_date": "2027-01-04",
   "data_date": "2026-12-31",
   "ref_trading_date": "2026-12-31",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1077,
+  "total_analyzed": 1076,
   "exact_ath": [
     {
       "today": 170.5,
@@ -2744,6 +2744,6 @@
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2027-01-01 04:53",
+  "intraday_updated": "2027-01-01 08:11",
   "is_intraday": true
 }

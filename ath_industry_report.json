@@ -6,7 +6,7 @@
   "ref_trading_date": "2026-12-31",
   "patched_bars": 0,
   "basis": "yfinance 2y monthly + 動能確認分數（最強族群挑 5）；最新K棒以證交所 MI_INDEX 校驗",
-  "total_analyzed": 1076,
+  "total_analyzed": 1075,
   "exact_ath": [
     {
       "today": 170.5,
@@ -477,7 +477,7 @@
       "ma5": 202.5,
       "ma20": 197.00933609008788,
       "ma60": 193.42193984985352,
-      "ma200": 193.9714974975586,
+      "ma200": 193.97149757385253,
       "gap_up": false,
       "close_near_high": true,
       "long_red": true,
@@ -2087,7 +2087,7 @@
       "ma5": 202.5,
       "ma20": 197.00933609008788,
       "ma60": 193.42193984985352,
-      "ma200": 193.9714974975586,
+      "ma200": 193.97149757385253,
       "gap_up": false,
       "close_near_high": true,
       "long_red": true,
@@ -2734,16 +2734,16 @@
   ],
   "top_industry": "生技醫療",
   "market_regime": {
-    "today": 90.9,
-    "ma200": 98.23858081054688,
-    "ma20": 90.3350001525879,
-    "ext_pct": -7.470161671715648,
+    "today": 90.9000015258789,
+    "ma200": 98.23858081817627,
+    "ma20": 90.33500022888184,
+    "ext_pct": -7.47016012566376,
     "in_stage2": false,
     "below_ma20": false
   },
   "v4_blocked": true,
   "v44_paused": false,
   "v45_filtered": [],
-  "intraday_updated": "2027-01-01 08:11",
+  "intraday_updated": "2027-01-01 13:09",
   "is_intraday": true
 }
